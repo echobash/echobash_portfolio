@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    
+    <title>Redis® Released 2025 - Ali Anwar | Conference Experience - Ali Anwar</title> 
+
+    
+    <link rel="preload" as="style" href="../../build/assets/app-RgUqtLfL.css" /><link rel="modulepreload" href="../../build/assets/app-Batvzl8p.js" /><link rel="stylesheet" href="../../build/assets/app-RgUqtLfL.css" data-navigate-track="reload" /><script type="module" src="../../build/assets/app-Batvzl8p.js" data-navigate-track="reload"></script>
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://echobash.com/">
+    <meta property="og:title" content="Ali Anwar - Backend Developer">
+    <meta property="og:description" content="Senior Backend Developer passionate about scalable systems. Let's connect.">
+    <meta property="og:image" content="https://echobash.com/images/echobash_original.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://echobash.com/">
+    <meta name="twitter:title" content="Ali Anwar - Backend Developer">
+    <meta name="twitter:description" content="Senior Backend Developer passionate about scalable systems. Let's connect.">
+    <meta name="twitter:image" content="https://echobash.com/images/echobash_original.png">
+
+    
+    <link rel="icon" href="../../images/echobashFav.png" type="image/png">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* Apply the font globally if using Google Fonts */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-gray-300 antialiased"> 
+
+    
+    <div class="relative min-h-screen">
+
+        
+        
+
+        
+        
+        <nav class="absolute top-0 left-0 right-0 z-50 px-4 sm:px-8 py-4">
+            <div class="container mx-auto flex justify-center sm:justify-start"> 
+                <ul class="flex items-center space-x-2 sm:space-x-3 bg-slate-800/80 backdrop-blur-md border border-slate-700/60 rounded-full px-3 py-2 shadow-lg">
+                                        <li>
+                        <a href="https://echobash.com" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
+                            
+                            <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li>
+                         
+                        <a href="https://echobash.com/portfolio" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
+                            <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clip-rule="evenodd"></path></svg>
+                            <span>Portfolio (Tech Stack)</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://echobash.com/work" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
+                             
+                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                            <span>Work Experience</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://echobash.com/projects" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
+                             
+                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                            <span>Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://echobash.com/certifications" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
+                             
+                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                            <span>Certifications</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://echobash.com/conferences" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 bg-gradient-to-r from-sky-500 to-blue-600 text-white shadow-md">
+                             
+                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            <span>Conferences</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://echobash.com/toolkit" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
+                             
+                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>Toolkit</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        
+        
+        <main class="pt-24 sm:pt-16">
+                
+    <div class="fixed inset-0 -z-10 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950"></div>
+        
+        <div class="absolute top-0 -left-4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute top-0 -right-4 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-8 left-20 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+    </div>
+
+    
+    <div class="relative z-10 w-full min-h-screen px-4 pt-20 pb-24 sm:px-6 lg:px-8">
+        
+        
+        <div class="max-w-5xl mx-auto">
+            
+            <a href="https://echobash.com/conferences" 
+               class="inline-flex items-center gap-2 mb-12 px-6 py-3 bg-slate-800/50 hover:bg-slate-800 border border-slate-700/50 hover:border-sky-500/50 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300 hover:scale-105 group">
+                <svg class="w-5 h-5 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                </svg>
+                Back to Conferences
+            </a>
+
+            
+            <div class="mb-16 opacity-0 animate-slide-up">
+                <div class="relative">
+                    
+                    <div class="absolute inset-0 bg-blue-500/10 rounded-3xl blur-2xl opacity-50"></div>
+                    
+                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 overflow-hidden p-8 lg:p-10">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+                            <div class="flex items-center gap-6">
+                                
+                                <div class="relative">
+                                    <div class="absolute inset-0 bg-white rounded-2xl blur-lg opacity-50"></div>
+                                    <div class="relative h-24 w-24 sm:h-28 sm:w-28 bg-white rounded-2xl flex items-center justify-center p-3 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                                        <svg viewBox="0 0 128 128" class="w-full h-full">
+                                            <path d="M21.4 97.6c0 1.8-1.5 3.5-3.5 3.5-1.5 0-2.8.4-4 1.3-1.3.8-2.2 1.9-3 3.2-1.6 2.1-2.4 4.6-2.7 5.5v12.5c0 1.9-1.6 3.5-3.6 3.5-1.9 0-3.5-1.6-3.5-3.5v-26c0-1.9 1.6-3.4 3.5-3.4 2 0 3.6 1.5 3.6 3.4v.5c.4-.5.9-1 1.4-1.3 2.2-1.4 5-2.6 8.3-2.6 2 0 3.5 1.5 3.5 3.4zm-1.9 13c.1-9 7-16.5 16.1-16.5 8.6 0 15.3 6.4 15.9 15.3v.3c0 .1 0 .5-.1.6-.2 1.6-1.6 2.6-3.4 2.6H27c.3 1.5 1.1 3.2 2.2 4.3 1.4 1.6 4 2.8 6.3 3 2.4.2 5.2-.4 6.8-1.6 1.4-1.4 4.1-1.3 4.9-.2.9.9 1.5 2.9 0 4.3-3.2 3-7.1 4.3-11.8 4.3-8.9 0-15.9-7.5-15.9-16.4zm7.1-3.2h18.6c-.7-2.6-4-6.5-9.7-7-5.6.2-8.3 4.3-8.9 7zm58.3 16.1c0 1.9-1.6 3.6-3.6 3.6-1.8 0-3.2-1.3-3.5-2.8-2.5 1.7-5.7 2.8-9 2.8-8.9 0-16-7.5-16-16.4 0-9 7.1-16.5 16-16.5 3.2 0 6.4 1.1 8.8 2.8V84.5c0-1.9 1.6-3.6 3.6-3.6s3.6 1.6 3.6 3.6v26.2l.1 12.8zm-16-22.2c-2.4 0-4.5 1-6.2 2.7-1.6 1.6-2.6 4-2.6 6.6 0 2.5 1 4.9 2.6 6.5 1.6 1.7 3.8 2.7 6.2 2.7 2.4 0 4.5-1 6.2-2.7 1.6-1.6 2.6-4 2.6-6.5 0-2.6-1-5-2.6-6.6-1.6-1.7-3.7-2.7-6.2-2.7zm28.6-15.4c0 2-1.5 3.6-3.6 3.6-2 0-3.6-1.6-3.6-3.6v-1.4c0-2 1.6-3.6 3.6-3.6s3.6 1.6 3.6 3.6v1.4zm0 11.9v25.7c0 2-1.5 3.6-3.6 3.6-2 0-3.6-1.6-3.6-3.6V97.8c0-2.1 1.6-3.6 3.6-3.6 2.1 0 3.6 1.5 3.6 3.6zm4.5 19.8c1.2-1.6 3.5-1.8 4.9-.5 1.7 1.4 4.7 3 7.2 2.9 1.8 0 3.4-.6 4.5-1.3.9-.8 1.2-1.4 1.2-2 0-.3-.1-.5-.2-.7-.1-.2-.3-.5-.9-.8-.9-.7-2.9-1.4-5.3-1.8h-.1c-2-.4-4-.9-5.7-1.7-1.8-.9-3.4-2-4.5-3.8-.7-1.2-1.1-2.6-1.1-4.1 0-3 1.7-5.6 3.9-7.2 2.3-1.6 5.1-2.4 8.1-2.4 4.5 0 7.8 2.2 9.9 3.6 1.6 1.1 2 3.2 1.1 4.9-1.1 1.6-3.2 2-4.9.9-2.1-1.4-4-2.4-6.1-2.4-1.6 0-3.1.5-4 1.2-.9.6-1.1 1.2-1.1 1.5 0 .3 0 .3.1.5.1.1.3.4.7.7.9.6 2.6 1.2 4.8 1.6l.1.1h.1c2.2.4 4.2 1 6.1 1.9 1.8.8 3.6 2 4.7 3.9.8 1.3 1.3 2.8 1.3 4.3 0 3.2-1.8 5.9-4.1 7.6-2.4 1.6-5.3 2.6-8.6 2.6-5.1-.1-9.1-2.4-11.7-4.5-1.4-1.3-1.6-3.5-.4-5z" fill="#636466"/>
+                                            <path fill="#A41E11" d="M106.9 62.7c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8-4.4-2.1-31.7-13.1-36.7-15.5-2.5-1.2-3.8-2.2-3.8-3.1v-9.4s35.6-7.8 41.4-9.8c5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 34.2 7.1 39 8.8v9.3c.1.9-1 1.9-3.5 3.2z"/>
+                                            <path fill="#D82C20" d="M106.9 53.3c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8C53.5 68 26.2 57 21.2 54.6c-4.9-2.4-5-4-.2-5.9 4.8-1.9 32.1-12.6 37.8-14.6 5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 30.5 12 35.3 13.7 5 1.8 5.2 3.2.2 5.8z"/>
+                                            <path fill="#A41E11" d="M106.9 47.4c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8-4.4-2.1-31.7-13.2-36.7-15.5-2.5-1.2-3.8-2.2-3.8-3.1v-9.4s35.6-7.8 41.4-9.8c5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 34.2 7.1 39 8.8v9.3c.1.9-1 1.9-3.5 3.2z"/>
+                                            <path fill="#D82C20" d="M106.9 38c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8-4.3-2.1-31.7-13.1-36.6-15.5-4.9-2.4-5-4-.2-5.9 4.8-1.9 32.1-12.6 37.8-14.6 5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 30.5 12 35.3 13.7 4.9 1.7 5.1 3.2.1 5.8z"/>
+                                            <path fill="#A41E11" d="M106.9 31.5c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8-4.3-2.1-31.7-13.1-36.6-15.5-2.5-1.2-3.8-2.2-3.8-3.1v-9.4s35.6-7.8 41.4-9.8c5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 34.2 7.1 39 8.8v9.3c0 .8-1.1 1.9-3.6 3.2z"/>
+                                            <path fill="#D82C20" d="M106.9 22.1c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8-4.3-2.1-31.7-13.1-36.6-15.5s-5-4-.2-5.9c4.8-1.9 32.1-12.6 37.8-14.6C64.7.8 66.7.8 71.5 2.6c4.9 1.8 30.5 12 35.3 13.7 4.9 1.7 5.1 3.2.1 5.8z"/>
+                                            <path fill="#fff" d="M76.2 13l-8.1.8-1.8 4.4-2.9-4.9-9.3-.8L61 10l-2-3.8 6.5 2.5 6.1-2-1.7 4zM65.8 34.1l-15-6.3 21.6-3.3z"/>
+                                            <ellipse fill="#fff" cx="45" cy="19.9" rx="11.5" ry="4.5"/>
+                                            <path fill="#7A0C00" d="M85.7 14.2l12.8 5-12.8 5.1z"/>
+                                            <path fill="#AD2115" d="M71.6 19.8l14.1-5.6v10.1l-1.3.5z"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                
+                                
+                            <div>
+                                    <h1 class="text-4xl sm:text-5xl font-bold text-sky-400 mb-4">
+                                        Redis® Released 2025
+                                    </h1>
+                                    <div class="flex flex-wrap items-center gap-6 text-gray-400">
+                                        <div class="flex items-center gap-2">
+                                            <svg class="w-5 h-5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                        </svg>
+                                            <span class="font-medium">Leela Ambience, New Delhi</span>
+                                        </div>
+                                        <div class="flex items-center gap-2">
+                                            <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                        </svg>
+                                            <span class="font-medium">January 2025</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            
+                            <div class="flex-shrink-0">
+                                <span class="inline-flex items-center px-6 py-3 bg-blue-500/20 backdrop-blur-sm text-blue-300 text-sm font-semibold rounded-full border border-blue-500/30 shadow-lg">
+                                    <div class="w-2 h-2 bg-blue-400 rounded-full mr-2 animate-pulse"></div>
+                                    Attended
+                                </span>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="content-section mb-12 opacity-0 animate-slide-up" style="animation-delay: 150ms">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-blue-500/10 rounded-3xl blur-2xl"></div>
+                    
+                    <div class="relative bg-gradient-to-br from-slate-800/90 to-slate-900/90 backdrop-blur-lg rounded-3xl shadow-2xl border-2 border-blue-500/40 p-8 lg:p-12">
+                        <div class="flex items-center gap-3 mb-8">
+                            <div class="w-12 h-12 rounded-xl bg-blue-500/20 border-2 border-blue-500/50 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                </svg>
+                            </div>
+                            <h2 class="text-3xl sm:text-4xl font-bold text-sky-400">
+                                Key Power Benefits & Insights
+                            </h2>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                            <div class="bg-blue-500/10 border-2 border-blue-500/30 rounded-2xl p-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="flex-shrink-0 w-8 h-8 rounded-lg bg-blue-500/30 flex items-center justify-center">
+                                        <span class="text-blue-300 font-bold text-xl">1</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-white mb-2">Context Engineering is Key</h3>
+                                        <p class="text-gray-300 leading-relaxed text-lg">
+                                            Redis is evolving from "Redis for webapps" to "Redis for LLM systems" - Context Engineering is the real power in today's era.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-blue-500/10 border-2 border-blue-500/30 rounded-2xl p-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="flex-shrink-0 w-8 h-8 rounded-lg bg-blue-500/30 flex items-center justify-center">
+                                        <span class="text-blue-300 font-bold text-xl">2</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-white mb-2">Faster AI = Better Context</h3>
+                                        <p class="text-gray-300 leading-relaxed text-lg">
+                                            Faster AI is not bigger models, it's better context engineering. Redis powers semantic caching and vector search for LLM systems.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-blue-500/10 border-2 border-blue-500/30 rounded-2xl p-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="flex-shrink-0 w-8 h-8 rounded-lg bg-blue-500/30 flex items-center justify-center">
+                                        <span class="text-blue-300 font-bold text-xl">3</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-white mb-2">Caching is the Unsung Hero</h3>
+                                        <p class="text-gray-300 leading-relaxed text-lg">
+                                            Caching silently carries app performance to skyrocket. Redis active-active features handle latency across multiple regions.
+                                        </p>
+                                    </div>
+                                </div>
+                        </div>
+
+                            <div class="bg-blue-500/10 border-2 border-blue-500/30 rounded-2xl p-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="flex-shrink-0 w-8 h-8 rounded-lg bg-blue-500/30 flex items-center justify-center">
+                                        <span class="text-blue-300 font-bold text-xl">4</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-white mb-2">Architecture = Tradeoffs</h3>
+                                        <p class="text-gray-300 leading-relaxed text-lg">
+                                            Always focus on what's fit for purpose. Design architecture to avoid cache stampede and thundering herd problems.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900/60 border border-blue-500/30 rounded-2xl p-6">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0">
+                                    <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold text-white mb-3">My Perspective Shift</h3>
+                                    <p class="text-lg text-gray-300 leading-relaxed mb-3">
+                                        <strong class="text-sky-400">Before:</strong> Redis = Caching, Rate Limiting, Distributed Locks
+                                    </p>
+                                    <p class="text-lg text-gray-300 leading-relaxed">
+                                        <strong class="text-blue-400">After:</strong> Redis = Context Engine powering LLM and agentic workloads, Vector Search, Semantic Caching, Multi-region Active-Active clusters
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="content-section mb-12 opacity-0 animate-slide-up" style="animation-delay: 300ms">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-blue-500/5 rounded-3xl blur-2xl"></div>
+                    
+                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 p-8 lg:p-12">
+                        <h2 class="text-3xl sm:text-4xl font-bold text-sky-400 mb-8">
+                            My Experience at Redis Released 2025
+                            <br>
+                            <span class="text-2xl text-gray-300 mt-2 block">Architecture, Context, and New Perspective</span>
+                        </h2>
+                        
+                        <div class="prose prose-invert max-w-none space-y-6">
+                            <p class="text-lg text-gray-300 leading-relaxed">
+                                Attended Redis Released 2025 last week, and the sessions + technical conversations shifted my understanding of how Redis is evolving - especially in the context of AI systems, vector search, and semantic caching.
+                            </p>
+
+                            <p class="text-lg text-gray-300 leading-relaxed">
+                                Right from the start, discussions with developers and architects revolved around real production use cases: <strong class="text-sky-400">cache layers</strong>, <strong class="text-sky-400">vector sets</strong>, <strong class="text-sky-400">multi-region strategies</strong>, <strong class="text-sky-400">active-active clusters</strong>, and <strong class="text-sky-400">LLM pipelines</strong>.
+                            </p>
+
+                            <p class="text-lg text-gray-300 leading-relaxed">
+                                I also spent time speaking with several industry leaders and Redis solution experts. Their insights added clarity to how Redis is expanding beyond traditional caching into context-aware AI infrastructure.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="content-section mb-12 opacity-0 animate-slide-up" style="animation-delay: 300ms">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-blue-500/5 rounded-3xl blur-2xl"></div>
+                    
+                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 p-8 lg:p-12">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-1 h-12 bg-blue-400 rounded-full"></div>
+                            <h2 class="text-3xl sm:text-4xl font-bold text-sky-400">
+                                Key Technical Notes by Different Speakers
+                            </h2>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                                        
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">O</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Omkar Konnur
+                                        </h3>
+                        </div>
+
+                                                                            <ul class="text-gray-200 space-y-3 list-none pl-0">
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">Context Engineering is the real power in today&#039;s era.</span>
+                                                </li>
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">Redis is evolving from &quot;Redis for webapps&quot; to similarly &quot;Redis for LLM systems.&quot;</span>
+                                                </li>
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">How redis vector sets, released recently this years handles redundancy and duplicacy.</span>
+                                                </li>
+                                                                                    </ul>
+                                                            </div>
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">K</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Kanika Gupta
+                                        </h3>
+                        </div>
+
+                                                                            <blockquote class="text-gray-200 text-lg leading-relaxed border-l-4 border-blue-500/70 pl-5 py-2 bg-blue-500/5 rounded-r-lg">
+                                            How Agentic workflows can be faster in migration and real-time knowledgebase transformation and migration with Redis as the dynamic layer?
+                            </blockquote>
+                                                            </div>
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">S</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Suman Guha
+                                        </h3>
+                        </div>
+
+                                                                            <blockquote class="text-gray-200 text-lg leading-relaxed border-l-4 border-blue-500/70 pl-5 py-2 bg-blue-500/5 rounded-r-lg">
+                                            Architecture is about tradeoffs. Always focus on what&#039;s fit for purpose.
+                            </blockquote>
+                                                            </div>
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">R</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Rhythm Goyal
+                                        </h3>
+                        </div>
+
+                                                                            <blockquote class="text-gray-200 text-lg leading-relaxed border-l-4 border-blue-500/70 pl-5 py-2 bg-blue-500/5 rounded-r-lg">
+                                            Caching is the unsung hero layer. It silently carries the app performance to skyrocket.
+                            </blockquote>
+                                                            </div>
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">M</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Murali Mohan Chakravarthy
+                                        </h3>
+                        </div>
+
+                                                                            <ul class="text-gray-200 space-y-3 list-none pl-0">
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">Ensure the right data goes into Redis.</span>
+                                                </li>
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">How to design your architecture to avoid cache stampede, thundering herd?</span>
+                                                </li>
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">Five stages of latency grief.</span>
+                                                </li>
+                                                                                    </ul>
+                                                            </div>
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">A</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Ashwin Hariharan
+                                        </h3>
+                        </div>
+
+                                                                            <ul class="text-gray-200 space-y-3 list-none pl-0">
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">How agentic AI works behind the hood?</span>
+                                                </li>
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">What goes into long-term and short-term memory and how Redis supports this design.</span>
+                                                </li>
+                                                                                    </ul>
+                                                            </div>
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">R</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Rishabh Gupta
+                                        </h3>
+                        </div>
+
+                                                                            <blockquote class="text-gray-200 text-lg leading-relaxed border-l-4 border-blue-500/70 pl-5 py-2 bg-blue-500/5 rounded-r-lg">
+                                            A real product implementation using Bloom Filters - great to see practical usage of the probablistic data structure I&#039;ve always enjoyed studying.
+                            </blockquote>
+                                                            </div>
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">P</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Prasan Kumar
+                                        </h3>
+                        </div>
+
+                                                                                                                        <blockquote class="text-gray-200 text-lg italic leading-relaxed border-l-4 border-blue-500/70 pl-5 py-2 mb-3 bg-blue-500/5 rounded-r-lg">
+                                                Great Walkthrough and demonstration of Vector Search, Vector DB, Semantic Search and Semantic Cache and Redis LangCache.
+                            </blockquote>
+                                                                                    <blockquote class="text-gray-200 text-xl font-semibold italic leading-relaxed border-l-4 border-blue-500/70 pl-5 py-2 mb-3 bg-blue-500/5 rounded-r-lg">
+                                                &quot;Faster AI is not bigger models, it&#039;s better context engineering.&quot;
+                            </blockquote>
+                                                                                                    </div>
+                                                            <div class="speaker-card group bg-gradient-to-br from-slate-900/60 to-slate-800/60 backdrop-blur-sm rounded-2xl p-6 border border-blue-500/30 hover:border-blue-500/60 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg hover:shadow-blue-500/10">
+                                    <div class="flex items-center gap-3 mb-4">
+                                        <div class="w-10 h-10 rounded-full bg-blue-500/20 border border-blue-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                            <span class="text-blue-400 font-bold text-lg">T</span>
+                        </div>
+                                        <h3 class="text-lg font-semibold text-sky-300 group-hover:text-sky-200 transition-colors">
+                                            Tanuj Tyagi
+                                        </h3>
+                        </div>
+
+                                                                            <ul class="text-gray-200 space-y-3 list-none pl-0">
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">How redis active-active feature deals with latency when data is across multiple regions and availability zones.</span>
+                                                </li>
+                                                                                            <li class="leading-relaxed flex items-start gap-3">
+                                                    <span class="flex-shrink-0 w-2 h-2 rounded-full bg-blue-400 mt-2"></span>
+                                                    <span class="text-base">How redis is powerful in games development.</span>
+                                                </li>
+                                                                                    </ul>
+                                                            </div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="content-section mb-12 opacity-0 animate-slide-up" style="animation-delay: 600ms">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-blue-500/5 rounded-3xl blur-2xl"></div>
+                    
+                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 p-8 lg:p-12">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-1 h-12 bg-blue-400 rounded-full"></div>
+                            <h2 class="text-3xl sm:text-4xl font-bold text-sky-400">
+                                Networking & Connections
+                            </h2>
+                    </div>
+
+                        <div class="prose prose-invert max-w-none space-y-6">
+                            <p class="text-lg text-gray-300 leading-relaxed">
+                                I personally liked how everyone focused on their problem statement first and then came out with how Redis was a good fit for purpose.
+                            </p>
+                            <p class="text-lg text-gray-300 leading-relaxed">
+                                Met several amazing people out there - <strong class="text-sky-400">Suryash Kumar Jha</strong>, <strong class="text-sky-400">Amandeep Prajapati</strong>, <strong class="text-sky-400">Bhavya Chopra</strong>, <strong class="text-sky-400">Sagar Dalal</strong>, <strong class="text-sky-400">Jatin Gupta</strong>, <strong class="text-sky-400">Kutub Jhabuawala</strong> and had good conversations, good perspectives shared.
+                            </p>
+                            <p class="text-lg text-gray-300 leading-relaxed">
+                                If you attended Redis Released and we didn't get a chance to connect, feel free to reach out here on <a href="https://www.linkedin.com/in/echobash" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 underline font-semibold">LinkedIn</a>. Always up for discussing backend architecture, caching strategies, or Redis in modern AI systems.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="content-section mb-12 opacity-0 animate-slide-up" style="animation-delay: 600ms">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-blue-500/5 rounded-3xl blur-2xl"></div>
+                    
+                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 p-8 lg:p-12">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-1 h-12 bg-blue-400 rounded-full"></div>
+                            <h2 class="text-3xl sm:text-4xl font-bold text-sky-400">
+                                Conference Photos
+                            </h2>
+                        </div>
+                        
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    
+                    <div class="sm:col-span-2 lg:col-span-2">
+                                <div class="relative group overflow-hidden rounded-2xl border-2 border-slate-700/50 hover:border-sky-500/50 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-2xl hover:shadow-sky-500/10">
+                        <img src="../../images/conferences/redis-released-2025/redis-1.jpg" 
+                             alt="Redis Released 2025 Conference" 
+                                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                             onclick="openLightbox(this.src)">
+                                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                                        <svg class="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                                                                    <div class="relative group overflow-hidden rounded-xl border-2 border-slate-700/50 hover:border-sky-500/50 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-xl hover:shadow-sky-500/10">
+                                        <img src="../../images/conferences/redis-released-2025/redis-2.jpg" 
+                             alt="Redis Released 2025 Conference" 
+                                             class="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-500"
+                             onclick="openLightbox(this.src)">
+                                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                                            <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                                                    <div class="relative group overflow-hidden rounded-xl border-2 border-slate-700/50 hover:border-sky-500/50 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-xl hover:shadow-sky-500/10">
+                                        <img src="../../images/conferences/redis-released-2025/redis-3.jpg" 
+                             alt="Redis Released 2025 Conference" 
+                                             class="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-500"
+                             onclick="openLightbox(this.src)">
+                                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                                            <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                                    </div>
+                    
+                                                            <div class="relative group overflow-hidden rounded-xl border-2 border-slate-700/50 hover:border-sky-500/50 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-xl hover:shadow-sky-500/10">
+                                    <img src="../../images/conferences/redis-released-2025/redis-4.jpg" 
+                             alt="Redis Released 2025 Conference" 
+                                         class="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-500"
+                             onclick="openLightbox(this.src)">
+                                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+                                        </svg>
+                                    </div>
+                    </div>
+                                                            <div class="relative group overflow-hidden rounded-xl border-2 border-slate-700/50 hover:border-sky-500/50 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-xl hover:shadow-sky-500/10">
+                                    <img src="../../images/conferences/redis-released-2025/redis-5.jpg" 
+                             alt="Redis Released 2025 Conference" 
+                                         class="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-500"
+                             onclick="openLightbox(this.src)">
+                                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+                                        </svg>
+                                    </div>
+                    </div>
+                                                            <div class="relative group overflow-hidden rounded-xl border-2 border-slate-700/50 hover:border-sky-500/50 transition-all duration-300 cursor-pointer shadow-lg hover:shadow-xl hover:shadow-sky-500/10">
+                                    <img src="../../images/conferences/redis-released-2025/redis-6.jpg" 
+                             alt="Redis Released 2025 Conference" 
+                                         class="w-full h-auto object-cover group-hover:scale-110 transition-transform duration-500"
+                             onclick="openLightbox(this.src)">
+                                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path>
+                                        </svg>
+                                    </div>
+                    </div>
+                                                </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="content-section mb-12 opacity-0 animate-slide-up" style="animation-delay: 750ms">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-blue-500/10 rounded-3xl blur-2xl"></div>
+                    
+                    <div class="relative bg-gradient-to-br from-slate-800/90 to-slate-900/90 backdrop-blur-lg rounded-3xl shadow-2xl border-2 border-blue-500/40 p-8 lg:p-12">
+                        <div class="flex items-center gap-4 mb-10">
+                            <div class="w-12 h-12 rounded-xl bg-blue-500/20 border-2 border-blue-500/50 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <h2 class="text-3xl sm:text-4xl font-bold text-sky-400">
+                                Complete Key Takeaways
+                            </h2>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                                        
+                                                            <div class="bg-slate-900/60 border-2 border-blue-500/30 rounded-2xl p-6 hover:border-blue-500/60 hover:bg-slate-900/80 transition-all duration-300 group">
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-3xl flex-shrink-0">🎯</div>
+                                        <div class="flex-1">
+                                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                                                Context Engineering is Key
+                                            </h3>
+                                            <p class="text-gray-300 leading-relaxed text-base">
+                                                Redis is evolving from &quot;Redis for webapps&quot; to &quot;Redis for LLM systems&quot; - Context Engineering is the real power in today&#039;s era.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="bg-slate-900/60 border-2 border-blue-500/30 rounded-2xl p-6 hover:border-blue-500/60 hover:bg-slate-900/80 transition-all duration-300 group">
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-3xl flex-shrink-0">⚡</div>
+                                        <div class="flex-1">
+                                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                                                Caching is the Unsung Hero
+                                            </h3>
+                                            <p class="text-gray-300 leading-relaxed text-base">
+                                                Caching silently carries app performance to skyrocket. It&#039;s the foundation of high-performance systems.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="bg-slate-900/60 border-2 border-blue-500/30 rounded-2xl p-6 hover:border-blue-500/60 hover:bg-slate-900/80 transition-all duration-300 group">
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-3xl flex-shrink-0">🚀</div>
+                                        <div class="flex-1">
+                                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                                                Faster AI = Better Context
+                                            </h3>
+                                            <p class="text-gray-300 leading-relaxed text-base">
+                                                Faster AI is not bigger models, it&#039;s better context engineering. Redis powers semantic caching and vector search.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="bg-slate-900/60 border-2 border-blue-500/30 rounded-2xl p-6 hover:border-blue-500/60 hover:bg-slate-900/80 transition-all duration-300 group">
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-3xl flex-shrink-0">⚖️</div>
+                                        <div class="flex-1">
+                                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                                                Architecture = Tradeoffs
+                                            </h3>
+                                            <p class="text-gray-300 leading-relaxed text-base">
+                                                Always focus on what&#039;s fit for purpose. Design architecture to avoid cache stampede and thundering herd problems.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="bg-slate-900/60 border-2 border-blue-500/30 rounded-2xl p-6 hover:border-blue-500/60 hover:bg-slate-900/80 transition-all duration-300 group">
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-3xl flex-shrink-0">🌍</div>
+                                        <div class="flex-1">
+                                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                                                Multi-Region Active-Active
+                                            </h3>
+                                            <p class="text-gray-300 leading-relaxed text-base">
+                                                Redis active-active features help deal with latency across multiple regions and availability zones.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="bg-slate-900/60 border-2 border-blue-500/30 rounded-2xl p-6 hover:border-blue-500/60 hover:bg-slate-900/80 transition-all duration-300 group">
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-3xl flex-shrink-0">🤖</div>
+                                        <div class="flex-1">
+                                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                                                Context Engine for AI
+                                            </h3>
+                                            <p class="text-gray-300 leading-relaxed text-base">
+                                                Redis is transforming from traditional caching to a context engine powering LLM and agentic workloads.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="bg-slate-900/60 border-2 border-blue-500/30 rounded-2xl p-6 hover:border-blue-500/60 hover:bg-slate-900/80 transition-all duration-300 group">
+                                    <div class="flex items-start gap-4">
+                                        <div class="text-3xl flex-shrink-0">🛡️</div>
+                                        <div class="flex-1">
+                                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                                                Avoid Common Pitfalls
+                                            </h3>
+                                            <p class="text-gray-300 leading-relaxed text-base">
+                                                Design architecture to avoid cache stampede and thundering herd problems. Ensure the right data goes into Redis.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="mb-12 opacity-0 animate-slide-up" style="animation-delay: 900ms">
+                <div class="flex flex-wrap gap-3">
+                                            <span class="px-4 py-2 bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 hover:text-sky-200 text-sm rounded-full font-medium border border-sky-500/30 hover:border-sky-400/50 transition-all duration-300 hover:scale-105 cursor-default">
+                            #redisreleased
+                        </span>
+                                            <span class="px-4 py-2 bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 hover:text-sky-200 text-sm rounded-full font-medium border border-sky-500/30 hover:border-sky-400/50 transition-all duration-300 hover:scale-105 cursor-default">
+                            #redisreleased2025
+                        </span>
+                                            <span class="px-4 py-2 bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 hover:text-sky-200 text-sm rounded-full font-medium border border-sky-500/30 hover:border-sky-400/50 transition-all duration-300 hover:scale-105 cursor-default">
+                            #techconference
+                        </span>
+                                            <span class="px-4 py-2 bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 hover:text-sky-200 text-sm rounded-full font-medium border border-sky-500/30 hover:border-sky-400/50 transition-all duration-300 hover:scale-105 cursor-default">
+                            #modernAI
+                        </span>
+                                            <span class="px-4 py-2 bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 hover:text-sky-200 text-sm rounded-full font-medium border border-sky-500/30 hover:border-sky-400/50 transition-all duration-300 hover:scale-105 cursor-default">
+                            #architecture
+                        </span>
+                                            <span class="px-4 py-2 bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 hover:text-sky-200 text-sm rounded-full font-medium border border-sky-500/30 hover:border-sky-400/50 transition-all duration-300 hover:scale-105 cursor-default">
+                            #caching
+                        </span>
+                                    </div>
+            </div>
+        </div>
+        
+    </div>
+
+    
+    <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/95 backdrop-blur-sm flex items-center justify-center p-4 transition-opacity duration-300" onclick="closeLightbox()">
+        <div class="relative max-w-7xl max-h-full" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" 
+                    class="absolute -top-12 right-0 text-white hover:text-gray-300 transition-colors bg-slate-800/80 hover:bg-slate-700/80 rounded-full p-2 border border-slate-600/50">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <img id="lightbox-img" src="" alt="Conference Photo" class="max-w-full max-h-[90vh] rounded-2xl shadow-2xl">
+        </div>
+    </div>
+
+    
+    <style>
+        @keyframes slide-up {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-slide-up {
+            animation: slide-up 0.8s ease-out forwards;
+        }
+    </style>
+
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Intersection Observer for scroll-triggered animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all content sections
+            document.querySelectorAll('.content-section').forEach(section => {
+                observer.observe(section);
+            });
+        });
+
+        // Lightbox functionality for conference photos
+        function openLightbox(imageSrc) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            if (lightbox && lightboxImg) {
+                lightboxImg.src = imageSrc;
+                lightbox.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            if (lightbox) {
+                lightbox.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        }
+
+        // Close lightbox on escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+        </main>
+
+        
+        <footer class="absolute bottom-0 left-0 right-0 p-4 text-center text-xs text-slate-500">
+            © 2026 Ali Anwar. All rights reserved.
+        </footer>
+
+    </div>
+
+    
+     
+
+    
+    
+</body>
+</html>
