@@ -2,517 +2,115 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    
-    
-    <title>Projects &amp; Open Source - Ali Anwar | Senior Platform Engineer - Ali Anwar</title> 
+    <title>Projects - Ali Anwar | echobash.com</title>
+    <meta name="description" content="Open-source projects by Ali Anwar: DevDunia developer toolkit and the Stripe Report Fetcher Chrome extension.">
+    <link rel="canonical" href="https://echobash.com/projects">
+    <script>document.documentElement.classList.add('js');</script>
 
-    
-    <link rel="preload" as="style" href="build/assets/app-RgUqtLfL.css" /><link rel="modulepreload" href="build/assets/app-Batvzl8p.js" /><link rel="stylesheet" href="build/assets/app-RgUqtLfL.css" data-navigate-track="reload" /><script type="module" src="build/assets/app-Batvzl8p.js" data-navigate-track="reload"></script>
-    <!-- Open Graph / Facebook -->
+    <link rel="stylesheet" href="assets/site.css?v=fb76be02">
+
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://echobash.com/">
-    <meta property="og:title" content="Ali Anwar - Backend Developer">
-    <meta property="og:description" content="Senior Backend Developer passionate about scalable systems. Let's connect.">
-    <meta property="og:image" content="images/echobash_original.png">
-
-    <!-- Twitter -->
+    <meta property="og:url" content="https://echobash.com/projects">
+    <meta property="og:title" content="Projects - Ali Anwar | echobash.com">
+    <meta property="og:description" content="Open-source projects by Ali Anwar: DevDunia developer toolkit and the Stripe Report Fetcher Chrome extension.">
+    <meta property="og:image" content="https://echobash.com/images/web/devdunia-screenshot.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://echobash.com/">
-    <meta name="twitter:title" content="Ali Anwar - Backend Developer">
-    <meta name="twitter:description" content="Senior Backend Developer passionate about scalable systems. Let's connect.">
-    <meta name="twitter:image" content="images/echobash_original.png">
+    <meta name="twitter:url" content="https://echobash.com/projects">
+    <meta name="twitter:title" content="Projects - Ali Anwar | echobash.com">
+    <meta name="twitter:description" content="Open-source projects by Ali Anwar: DevDunia developer toolkit and the Stripe Report Fetcher Chrome extension.">
+    <meta name="twitter:image" content="https://echobash.com/images/web/devdunia-screenshot.jpg">
 
-    
     <link rel="icon" href="images/echobashFav.png" type="image/png">
-
-    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <style>
-        /* Apply the font globally if using Google Fonts */
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
 </head>
-<body class="bg-slate-900 text-gray-300 antialiased"> 
+<body class="cf">
+<div class="cf-bg"><div class="cf-orb o1"></div><div class="cf-orb o2"></div><div class="cf-orb o3"></div></div>
 
-    
-    <div class="relative min-h-screen">
-
-        
-        
-
-        
-        
-        <nav class="absolute top-0 left-0 right-0 z-50 px-4 sm:px-8 py-4">
-            <div class="container mx-auto flex justify-center sm:justify-start"> 
-                <ul class="flex items-center space-x-2 sm:space-x-3 bg-slate-800/80 backdrop-blur-md border border-slate-700/60 rounded-full px-3 py-2 shadow-lg">
-                                        <li>
-                        <a href="https://echobash.com" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                            
-                            <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
-                            <span>Home</span>
-                        </a>
-                    </li>
-                    <li>
-                         
-                        <a href="https://echobash.com/portfolio" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                            <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clip-rule="evenodd"></path></svg>
-                            <span>Portfolio (Tech Stack)</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://echobash.com/work" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                             
-                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
-                            <span>Work Experience</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://echobash.com/projects" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 bg-gradient-to-r from-sky-500 to-blue-600 text-white shadow-md">
-                             
-                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
-                            <span>Projects</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://echobash.com/certifications" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                             
-                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
-                            <span>Certifications</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://echobash.com/conferences" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                             
-                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                            <span>Conferences</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://echobash.com/toolkit" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                             
-                             <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                            <span>Toolkit</span>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-
-        
-        
-        <main class="pt-24 sm:pt-16">
-                
-    <div class="fixed inset-0 -z-10 overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950"></div>
-        
-        <div class="absolute top-0 -left-4 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl"></div>
-        <div class="absolute top-0 -right-4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
-        <div class="absolute -bottom-8 left-20 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
+<header class="cf-nav">
+    <div class="cf-wrap cf-nav-in">
+        <a href="index.html" class="cf-brand"><img src="images/web/echobash.png" alt="" width="34" height="34"><span><i>~/</i>echobash</span></a>
+        <nav class="cf-links" aria-label="Main"><a href="index.html" class="">Home</a><a href="portfolio.html" class="">Tech Stack</a><a href="work.html" class="">Experience</a><a href="projects.html" class="on" aria-current="page">Projects</a><a href="certifications.html" class="">Certifications</a><a href="conferences.html" class="">Conferences</a><a href="toolkit.html" class="">DevDunia</a></nav>
+        <a class="cf-btn primary" href="https://drive.google.com/file/d/12S1rtN4WiniWz-06fGOFqUMXgOeY4wAU/view" target="_blank" rel="noopener noreferrer">Resume</a>
     </div>
+</header>
 
-    
-    <div class="relative z-10 w-full min-h-screen px-4 pt-20 pb-24 sm:px-6 lg:px-8">
-        
+<main>
+    <section class="cf-wrap cf-page-hero">
+        <span class="cf-kicker"><span class="dot"></span>$ ls ~/open-source</span>
+        <h1>Things I've <span class="cf-grad">shipped.</span></h1>
+        <p class="lead">Open-source tools used by thousands of developers, finance teams and founders. Free, private, and auditable.</p>
+    </section>
 
-        
-        <div class="max-w-7xl mx-auto mb-24">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold mb-3">
-                    <span class="text-sky-400">Open Source Projects</span>
-                </h2>
-                <div class="h-1 w-16 bg-gradient-to-r from-sky-400 to-blue-400 mx-auto rounded-full"></div>
-            </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                
-                
-                <div class="project-card group relative opacity-0 animate-slide-up">
-                    <div class="absolute inset-0 bg-gradient-to-r from-sky-500/10 via-transparent to-cyan-500/10 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-2xl"></div>
-                    
-                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 overflow-hidden transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-2xl group-hover:shadow-sky-500/10 group-hover:border-sky-500/50">
-                        
-                        
-                        <div class="p-8 lg:p-10 border-b border-slate-700/50 bg-gradient-to-r from-sky-500/5 to-cyan-500/5">
-                            <div class="flex items-center justify-between mb-6">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-sky-500/20 to-cyan-500/20 border border-sky-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                                        <svg class="w-6 h-6 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
-                                        </svg>
-                                    </div>
-                            <div>
-                                        <p class="text-xs uppercase tracking-wider text-sky-400 font-semibold mb-1">Open-Source Toolkit</p>
-                                        <h3 class="text-2xl sm:text-3xl font-bold text-white">DevDunia</h3>
-                                    </div>
-                            </div>
-                                <span class="px-4 py-2 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold border border-emerald-500/30">
-                                Active
-                            </span>
-                        </div>
-                            
-                            
-                            <div class="relative overflow-hidden rounded-2xl border border-slate-700/50 bg-slate-900/50 p-6">
-                                <img src="images/devdunia_logo.png" alt="DevDunia" class="w-full h-auto object-contain group-hover:scale-105 transition-transform duration-500">
-                            </div>
-                        </div>
-                        
-                        
-                        <div class="p-8 lg:p-10">
-                            <p class="text-base text-gray-300 leading-relaxed mb-6">
-                                A growing suite of developer tools focused on productivity: formatters, encoders, security helpers, and workflow accelerators you can run in the browser with zero signup.
-                            </p>
-                            
-                            
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="px-3 py-1.5 bg-sky-500/15 text-sky-200 text-xs rounded-full font-medium border border-sky-500/20">HTML</span>
-                                <span class="px-3 py-1.5 bg-cyan-500/15 text-cyan-200 text-xs rounded-full font-medium border border-cyan-500/20">Tailwind CSS</span>
-                                <span class="px-3 py-1.5 bg-yellow-500/15 text-yellow-200 text-xs rounded-full font-medium border border-yellow-500/20">JavaScript</span>
-                            </div>
-                            
-                            
-                            <div class="flex items-center gap-6 mb-8 text-sm text-gray-400">
-                                <div class="flex items-center gap-2">
-                                    <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                                    </svg>
-                                    <span>100+ tools</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.49 6.01 13.7C3.72 14.18 3.23 12.73 3.23 12.73C2.88 11.84 2.34 11.64 2.34 11.64C1.64 11.15 2.39 11.15 2.39 11.15C3.15 11.2 3.57 11.87 3.57 11.87C4.24 13.03 5.38 12.69 5.88 12.46C5.95 11.98 6.16 11.65 6.38 11.45C4.66 11.25 2.87 10.59 2.87 7.77C2.87 6.93 3.17 6.23 3.65 5.69C3.57 5.49 3.31 4.73 3.73 3.65C3.73 3.65 4.37 3.44 5.99 4.51C6.6 4.35 7.3 4.27 8 4.27C8.7 4.27 9.4 4.35 10.01 4.51C11.63 3.44 12.27 3.65 12.27 3.65C12.69 4.73 12.43 5.49 12.35 5.69C12.83 6.23 13.13 6.93 13.13 7.77C13.13 10.6 11.34 11.25 9.62 11.45C9.9 11.7 10.17 12.24 10.17 13.05C10.17 14.21 10.16 15.09 10.16 15.21C10.16 15.42 10.31 15.67 10.71 15.59C13.71 14.53 16 11.54 16 8C16 3.58 12.42 0 8 0Z"/>
-                                    </svg>
-                                    <span>15+ forks</span>
-                                </div>
-                        </div>
-                            
-                            
-                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                                <a href="https://devdunia.com" target="_blank" rel="noopener noreferrer"
-                                   class="inline-flex items-center justify-center px-4 py-3 bg-gradient-to-r from-sky-500 to-blue-500 hover:from-sky-400 hover:to-blue-400 text-white font-semibold rounded-xl transition-all duration-300 hover:scale-105 shadow-lg shadow-sky-500/25 hover:shadow-sky-500/40">
-                                Try Live
-                            </a>
-                            <a href="https://echobash.com/toolkit"
-                                   class="inline-flex items-center justify-center px-4 py-3 bg-slate-700/50 hover:bg-slate-700 border border-slate-600/50 hover:border-cyan-400/50 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300 hover:scale-105">
-                                Browse Tools
-                            </a>
-                                <a href="https://github.com/echobash/devdunia" target="_blank" rel="noopener noreferrer"
-                                   class="inline-flex items-center justify-center px-4 py-3 bg-slate-700/50 hover:bg-slate-700 border border-slate-600/50 hover:border-sky-400/50 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300 hover:scale-105">
-                                View GitHub
-                            </a>
-                            </div>
-                        </div>
-                    </div>
+    <section class="cf-wrap">
+        <article class="cf-project cf-reveal" style="--accent:#a855f7;--accent-2:#3b82f6">
+            <div class="cf-project-media"><div class="cf-window"><div class="bar"><i></i><i></i><i></i><span>devdunia.com</span></div><button type="button" class="cf-shot" style="margin:0;border-radius:0;box-shadow:none;background:transparent" data-lb="projects" data-full="images/web/devdunia-screenshot.jpg" data-cap="DevDunia — developer and pen-testing tools"><img src="images/web/devdunia-screenshot.jpg" alt="DevDunia — developer and pen-testing tools" loading="lazy"></button></div></div>
+            <div class="cf-project-body">
+                <div class="top"><img src="images/web/devdunia-logo.png" alt=""><div><span class="cf-pill live">● Active</span><h2>DevDunia</h2></div></div>
+                <p class="lead">A growing suite of developer tools focused on productivity: formatters, encoders, security helpers and workflow accelerators you can run in the browser with zero signup.</p>
+                <div class="cf-mini-stats"><div><b>100+</b><span>tools</span></div><div><b>15+</b><span>forks</span></div><div><b>MIT</b><span>license</span></div></div>
+                <div class="cf-tags"><span class="cf-tag">HTML</span><span class="cf-tag">Tailwind CSS</span><span class="cf-tag">JavaScript</span></div>
+                <div class="cf-row" style="margin-top:auto">
+                    <a class="cf-btn primary" href="https://devdunia.com" target="_blank" rel="noopener noreferrer">Try live <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                    <a class="cf-btn" href="https://github.com/echobash/devdunia" target="_blank" rel="noopener noreferrer"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 007.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
                 </div>
-
-                
-                <div class="project-card group relative opacity-0 animate-slide-up" style="animation-delay: 150ms">
-                    <div class="absolute inset-0 bg-gradient-to-r from-purple-500/10 via-transparent to-pink-500/10 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-2xl"></div>
-                    
-                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 overflow-hidden transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-2xl group-hover:shadow-purple-500/10 group-hover:border-purple-500/50">
-                        
-                        
-                        <div class="p-8 lg:p-10 border-b border-slate-700/50 bg-gradient-to-r from-purple-500/5 to-pink-500/5">
-                            <div class="flex items-center justify-between mb-6">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500/20 to-pink-500/20 border border-purple-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                                        <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
-                                        </svg>
-                                    </div>
-                            <div>
-                                        <p class="text-xs uppercase tracking-wider text-purple-400 font-semibold mb-1">Chrome Extension</p>
-                                        <h3 class="text-2xl sm:text-3xl font-bold text-white">Stripe Report Fetcher</h3>
-                                    </div>
-                            </div>
-                                <span class="px-4 py-2 rounded-full bg-sky-500/20 text-sky-300 text-xs font-semibold border border-sky-500/30">
-                                Live
-                            </span>
-                        </div>
-                            
-                            
-                            <div class="relative overflow-hidden rounded-2xl border border-slate-700/50 bg-gradient-to-br from-purple-900/30 to-pink-900/30 p-6">
-                                <img src="images/stripe-logo.jpg" alt="Stripe Report Fetcher" class="w-full h-auto object-contain group-hover:scale-105 transition-transform duration-500">
-                            </div>
-                        </div>
-                        
-                        
-                        <div class="p-8 lg:p-10">
-                            <p class="text-base text-gray-300 leading-relaxed mb-6">
-                                Download Stripe charges, refunds, payouts, customers, and balance transactions as clean CSVs. Built for finance teams and engineers who need private, on-demand exports.
-                            </p>
-                            
-                            
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="px-3 py-1.5 bg-blue-500/15 text-blue-200 text-xs rounded-full font-medium border border-blue-500/20">Chrome MV3</span>
-                                <span class="px-3 py-1.5 bg-indigo-500/15 text-indigo-200 text-xs rounded-full font-medium border border-indigo-500/20">Stripe API</span>
-                                <span class="px-3 py-1.5 bg-fuchsia-500/15 text-fuchsia-200 text-xs rounded-full font-medium border border-fuchsia-500/20">CSV Export</span>
-                                <span class="px-3 py-1.5 bg-sky-500/15 text-sky-200 text-xs rounded-full font-medium border border-sky-500/20">Client-side</span>
-                            </div>
-                            
-                            
-                            <div class="flex items-center gap-6 mb-8 text-sm text-gray-400">
-                                <div class="flex items-center gap-2">
-                                    <svg class="w-4 h-4 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
-                                    </svg>
-                            <span>2k+ exports</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
-                                    </svg>
-                            <span>Privacy-first</span>
-                        </div>
-                            </div>
-                            
-                            
-                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                            <a href="https://echobash.com/projects/show/stripe-reports"
-                                   class="inline-flex items-center justify-center px-4 py-3 bg-slate-700/50 hover:bg-slate-700 border border-slate-600/50 hover:border-sky-400/50 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300 hover:scale-105">
-                                    Read More
-                            </a>
-                                <a href="https://chromewebstore.google.com/detail/eiekgkgjpglcajifogmdpbbkckcmmhbl" target="_blank" rel="noopener noreferrer"
-                                   class="inline-flex items-center justify-center px-4 py-3 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-400 hover:to-pink-400 text-white font-semibold rounded-xl transition-all duration-300 hover:scale-105 shadow-lg shadow-purple-500/25 hover:shadow-purple-500/40">
-                                Add Extension
-                            </a>
-                                <a href="https://github.com/echobash/fetch-stripe-reports" target="_blank" rel="noopener noreferrer"
-                                   class="inline-flex items-center justify-center px-4 py-3 bg-slate-700/50 hover:bg-slate-700 border border-slate-600/50 hover:border-sky-400/50 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300 hover:scale-105">
-                                View GitHub
-                            </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
             </div>
+        </article>
+
+        <article class="cf-project rev cf-reveal" style="--accent:#635bff;--accent-2:#06b6d4">
+            <div class="cf-project-media"><a href="projects/show/stripe-reports/" style="display:block;width:100%"><img class="cf-project-hero-img" src="images/stripe-logo.jpg" alt="Stripe Report Fetcher"></a></div>
+            <div class="cf-project-body">
+                <div class="top"><div><span class="cf-pill accent">Chrome extension</span> <span class="cf-pill live">● Live</span><h2 style="margin-top:8px">Stripe Report Fetcher</h2></div></div>
+                <p class="lead">Download Stripe charges, refunds, payouts, customers and balance transactions as clean CSVs. Built for finance teams and engineers who need private, on-demand exports.</p>
+                <div class="cf-mini-stats"><div><b>2k+</b><span>exports</span></div><div><b>0</b><span>servers</span></div><div><b>MV3</b><span>Chrome</span></div></div>
+                <div class="cf-tags"><span class="cf-tag">Chrome MV3</span><span class="cf-tag">Stripe API</span><span class="cf-tag">CSV export</span><span class="cf-tag">Client-side</span></div>
+                <div class="cf-row" style="margin-top:auto">
+                    <a class="cf-btn primary" href="projects/show/stripe-reports/">Read more <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+                    <a class="cf-btn" href="https://chromewebstore.google.com/detail/eiekgkgjpglcajifogmdpbbkckcmmhbl" target="_blank" rel="noopener noreferrer">Add extension <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                    <a class="cf-btn" href="https://github.com/echobash/fetch-stripe-reports" target="_blank" rel="noopener noreferrer"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 007.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <section class="cf-wrap cf-section">
+        <div class="cf-section-title cf-reveal"><div><span class="cf-eyebrow">// activity</span><h2>Coding activity</h2><p>Where the commits and the problem-solving happen.</p></div></div>
+        
+        <div class="cf-activity">
+            <article class="cf-act cf-reveal">
+                <header>
+                    <div><b data-count="1044">1,044</b><span>GitHub contributions in 2025</span></div>
+                    <a class="cf-btn" href="https://github.com/echobash" target="_blank" rel="noopener noreferrer"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 007.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+                </header>
+                <button type="button" class="shot" data-lb="activity" data-full="images/web/github.jpg" data-cap="GitHub contribution graph"><img src="images/web/github.jpg" alt="GitHub contribution graph" loading="lazy"></button>
+                <div class="cf-row"><span>277 active days</span><span>127-day streak</span></div>
+                <button type="button" class="shot" data-lb="activity" data-full="images/web/holopin.jpg" data-cap="Holopin badges: Hacktoberfest, DigitalOcean and more"><img src="images/web/holopin.jpg" alt="Holopin badges" loading="lazy"></button>
+            </article>
+            <article class="cf-act cf-reveal">
+                <header>
+                    <div><b data-count="435">435</b><span>LeetCode problems solved</span></div>
+                    <a class="cf-btn" href="https://leetcode.com/u/echobash/" target="_blank" rel="noopener noreferrer"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M13.483 0a1.374 1.374 0 00-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 00-1.209 2.104 5.35 5.35 0 00-.125.513 5.527 5.527 0 00.062 2.362 5.83 5.83 0 00.349 1.017 5.938 5.938 0 001.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 00-1.951-.003l-2.396 2.392a3.021 3.021 0 01-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 01.066-.523 2.545 2.545 0 01.619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 00-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0013.483 0zm-2.866 12.815a1.38 1.38 0 00-1.38 1.382 1.38 1.38 0 001.38 1.382H20.79a1.38 1.38 0 001.38-1.382 1.38 1.38 0 00-1.38-1.382z"/></svg>LeetCode</a>
+                </header>
+                <div class="cf-lc"><div><b>324</b><small>Easy · /922</small><i style="--w:35.1%;--c:#34d399"></i></div><div><b>108</b><small>Medium · /1,996</small><i style="--w:5.4%;--c:#fbbf24"></i></div><div><b>3</b><small>Hard · /903</small><i style="--w:0.3%;--c:#f87171"></i></div></div>
+                <button type="button" class="shot dark" data-lb="activity" data-full="images/web/leetcode.jpg" data-cap="LeetCode profile: contest rating, badges and submissions"><img src="images/web/leetcode.jpg" alt="LeetCode profile" loading="lazy"></button>
+                <div class="cf-row"><span>352 active days</span><span>166-day max streak</span><span>1,532 submissions</span></div>
+            </article>
         </div>
+    </section>
 
-        
-        <div class="max-w-7xl mx-auto mb-24">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold mb-3">
-                    <span class="text-cyan-400">Coding Activity</span>
-                </h2>
-                <div class="h-1 w-16 bg-gradient-to-r from-cyan-400 to-blue-400 mx-auto rounded-full"></div>
-            </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                
-                
-                <div class="activity-card group relative opacity-0 animate-slide-up" style="animation-delay: 300ms">
-                    <div class="absolute inset-0 bg-gradient-to-r from-green-500/10 via-transparent to-emerald-500/10 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-2xl"></div>
-                    
-                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 overflow-hidden transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-2xl group-hover:shadow-green-500/10 group-hover:border-green-500/50 p-8">
-                        <div class="flex items-center justify-between mb-6">
-                            <div class="flex items-center gap-4">
-                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-500/20 border border-green-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                                    <svg class="w-6 h-6 text-green-400" fill="currentColor" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.49 6.01 13.7C3.72 14.18 3.23 12.73 3.23 12.73C2.88 11.84 2.34 11.64 2.34 11.64C1.64 11.15 2.39 11.15 2.39 11.15C3.15 11.2 3.57 11.87 3.57 11.87C4.24 13.03 5.38 12.69 5.88 12.46C5.95 11.98 6.16 11.65 6.38 11.45C4.66 11.25 2.87 10.59 2.87 7.77C2.87 6.93 3.17 6.23 3.65 5.69C3.57 5.49 3.31 4.73 3.73 3.65C3.73 3.65 4.37 3.44 5.99 4.51C6.6 4.35 7.3 4.27 8 4.27C8.7 4.27 9.4 4.35 10.01 4.51C11.63 3.44 12.27 3.65 12.27 3.65C12.69 4.73 12.43 5.49 12.35 5.69C12.83 6.23 13.13 6.93 13.13 7.77C13.13 10.6 11.34 11.25 9.62 11.45C9.9 11.7 10.17 12.24 10.17 13.05C10.17 14.21 10.16 15.09 10.16 15.21C10.16 15.42 10.31 15.67 10.71 15.59C13.71 14.53 16 11.54 16 8C16 3.58 12.42 0 8 0Z"/>
-                            </svg>
-                        </div>
-                                <div>
-                                    <h3 class="text-2xl font-bold text-white mb-1">GitHub Activity</h3>
-                                    <p class="text-sm text-gray-400">
-                                        <span class="text-green-400 font-semibold">1,172 contributions</span> in the last year
-                                    </p>
-                                </div>
-                    </div>
-                        </div>
-                        
-                        <div class="bg-slate-900/50 rounded-2xl p-4 border border-slate-700/50 mb-6 overflow-hidden">
-                            <img src="images/codeonline/github.png" alt="GitHub Contribution Graph" class="w-full h-auto rounded-lg group-hover:scale-105 transition-transform duration-500">
-                        </div>
-                        
-                        <div class="flex justify-center gap-6 text-sm text-gray-400">
-                            <div class="flex items-center gap-2">
-                                <div class="w-2 h-2 bg-green-400 rounded-full"></div>
-                                <span>277 active days</span>
-                    </div>
-                            <span>•</span>
-                            <div class="flex items-center gap-2">
-                                <div class="w-2 h-2 bg-emerald-400 rounded-full"></div>
-                                <span>127-day streak</span>
-                    </div>
-                        </div>
-                        
-                        <div class="mt-6 text-center">
-                            <a href="https://github.com/echobash" target="_blank" rel="noopener noreferrer"
-                               class="inline-flex items-center gap-2 px-6 py-3 bg-slate-700/50 hover:bg-slate-700 border border-slate-600/50 hover:border-green-400/50 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300 hover:scale-105">
-                                View GitHub Profile
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="activity-card group relative opacity-0 animate-slide-up" style="animation-delay: 450ms">
-                    <div class="absolute inset-0 bg-gradient-to-r from-orange-500/10 via-transparent to-yellow-500/10 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-2xl"></div>
-
-                    <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl shadow-2xl border border-slate-700/60 overflow-hidden transition-all duration-500 group-hover:scale-[1.02] group-hover:shadow-2xl group-hover:shadow-orange-500/10 group-hover:border-orange-500/50 p-8">
-                        <div class="flex items-center justify-between mb-6">
-                            <div class="flex items-center gap-4">
-                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500/20 to-yellow-500/20 border border-orange-500/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                                    <span class="text-xl font-bold text-white">LC</span>
-            </div>
-                                <div>
-                                    <h3 class="text-2xl font-bold text-white mb-1">LeetCode Activity</h3>
-                                    <p class="text-sm text-gray-400">
-                                        <span class="text-orange-400 font-semibold">423 problems</span> solved
-                                    </p>
-                        </div>
-                    </div>
-                        </div>
-                        
-                        
-                        <div class="grid grid-cols-3 gap-4 mb-6">
-                            <div class="bg-slate-900/50 rounded-xl p-4 border border-slate-700/50 text-center group-hover:border-green-500/30 transition-colors">
-                                <div class="text-3xl font-bold text-green-400">315</div>
-                                <div class="text-xs text-gray-400 mt-1">Easy</div>
-                                <div class="text-xs text-gray-500 mt-1">315/915</div>
-                            </div>
-                            <div class="bg-slate-900/50 rounded-xl p-4 border border-slate-700/50 text-center group-hover:border-yellow-500/30 transition-colors">
-                                <div class="text-3xl font-bold text-yellow-400">105</div>
-                                <div class="text-xs text-gray-400 mt-1">Medium</div>
-                                <div class="text-xs text-gray-500 mt-1">105/1960</div>
-                            </div>
-                            <div class="bg-slate-900/50 rounded-xl p-4 border border-slate-700/50 text-center group-hover:border-red-500/30 transition-colors">
-                                <div class="text-3xl font-bold text-red-400">3</div>
-                                <div class="text-xs text-gray-400 mt-1">Hard</div>
-                                <div class="text-xs text-gray-500 mt-1">3/888</div>
-                    </div>
-                </div>
-
-                        <div class="bg-slate-900/50 rounded-2xl p-4 border border-slate-700/50 mb-6 overflow-hidden">
-                            <img src="images/codeonline/leetcode.png" alt="LeetCode Activity" class="w-full h-auto rounded-lg group-hover:scale-105 transition-transform duration-500">
-                        </div>
-                        
-                        <div class="flex justify-center gap-6 text-sm text-gray-400 mb-6">
-                            <div class="flex items-center gap-2">
-                                <div class="w-2 h-2 bg-green-400 rounded-full"></div>
-                                <span>352 active days</span>
-                            </div>
-                            <span>•</span>
-                            <div class="flex items-center gap-2">
-                                <div class="w-2 h-2 bg-yellow-400 rounded-full"></div>
-                                <span>166-day streak</span>
-                            </div>
-                            <span>•</span>
-                            <div class="flex items-center gap-2">
-                                <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-                                <span>1,712 submissions</span>
-                            </div>
-                        </div>
-                        
-                        <div class="text-center">
-                            <a href="https://leetcode.com/u/echobash/" target="_blank" rel="noopener noreferrer"
-                               class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-orange-600 to-yellow-600 hover:from-orange-500 hover:to-yellow-500 text-white font-semibold rounded-xl transition-all duration-300 hover:scale-105 shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40">
-                                View LeetCode Profile
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+    <section class="cf-cta cf-wrap">
+        <div class="cf-cta-box cf-reveal">
+            <h2>Need a quick dev tool?</h2>
+            <p>DevDunia has 100+ of them — free, fast, and nothing leaves your browser.</p>
+            <div class="row"><a class="cf-btn primary" style="--accent:#a855f7;--accent-2:#3b82f6" href="https://devdunia.com" target="_blank" rel="noopener noreferrer">Open DevDunia <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a></div>
         </div>
+    </section>
+</main>
 
-        
-        <div class="max-w-4xl mx-auto text-center">
-            <div class="relative">
-                <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/20 via-sky-500/20 to-blue-500/20 rounded-3xl blur-3xl"></div>
-                <div class="relative bg-gradient-to-br from-slate-800/80 to-slate-900/80 backdrop-blur-lg rounded-3xl border border-slate-700/50 p-12 shadow-2xl">
-                    <h2 class="text-3xl sm:text-4xl font-bold mb-4">
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-400 to-blue-400">
-                            Ready to Explore Powerful Developer Tools?
-                        </span>
-                    </h2>
-                    <p class="text-lg text-gray-400 mb-8 max-w-md mx-auto">
-                        Discover DevDunia — a comprehensive suite of 80+ developer tools built for productivity and efficiency.
-                    </p>
-                    <a href="https://echobash.com/toolkit"
-                       class="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-cyan-500 to-sky-500 hover:from-cyan-400 hover:to-sky-400 text-white font-semibold rounded-xl transition-all duration-300 hover:scale-105 shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                        </svg>
-                Discover DevDunia
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                </svg>
-            </a>
-        </div>
-            </div>
-        </div>
-
-    </div> 
-
-    
-    <style>
-        @keyframes slide-up {
-            from {
-                opacity: 0;
-                transform: translateY(40px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        
-        .animate-slide-up {
-            animation: slide-up 0.8s ease-out forwards;
-        }
-    </style>
-
-    
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Intersection Observer for scroll-triggered animations
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-            
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.opacity = '1';
-                    }
-                });
-            }, observerOptions);
-            
-            // Observe all cards
-            document.querySelectorAll('.project-card, .activity-card').forEach(card => {
-                observer.observe(card);
-            });
-        });
-    </script>
-        </main>
-
-        
-        <footer class="absolute bottom-0 left-0 right-0 p-4 text-center text-xs text-slate-500">
-            © 2026 Ali Anwar. All rights reserved.
-        </footer>
-
-    </div>
-
-    
-     
-
-    
-    
+<footer class="cf-footer">© 2026 Ali Anwar. All rights reserved.</footer>
+<script src="assets/site.js?v=fb76be02" defer></script>
 </body>
 </html>

@@ -2,392 +2,149 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Conferences &amp; Community Events - Ali Anwar | echobash.com</title>
+    <meta name="description" content="Ali Anwar at developer conferences and community events — Atlassian, AWS, Redis and more. Photos, talks and takeaways.">
+    <link rel="canonical" href="https://echobash.com/conferences">
+    <script>document.documentElement.classList.add('js');</script>
 
-    <title>Tech Conferences - Ali Anwar | Industry Events &amp; Networking</title>
-
-    <link rel="preload" as="style" href="build/assets/app-RgUqtLfL.css" /><link rel="modulepreload" href="build/assets/app-Batvzl8p.js" /><link rel="stylesheet" href="build/assets/app-RgUqtLfL.css" data-navigate-track="reload" /><script type="module" src="build/assets/app-Batvzl8p.js" data-navigate-track="reload"></script>
+    <link rel="stylesheet" href="assets/site.css?v=fb76be02">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://echobash.com/conferences">
-    <meta property="og:title" content="Ali Anwar - Conference Experiences">
-    <meta property="og:description" content="Tech conferences attended by Ali Anwar — Redis, AWS, Atlassian and more.">
-    <meta property="og:image" content="images/echobash_original.png">
+    <meta property="og:title" content="Conferences &amp; Community Events - Ali Anwar | echobash.com">
+    <meta property="og:description" content="Ali Anwar at developer conferences and community events — Atlassian, AWS, Redis and more. Photos, talks and takeaways.">
+    <meta property="og:image" content="https://echobash.com/images/conferences/atlassian/web/group1.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://echobash.com/conferences">
-    <meta name="twitter:title" content="Ali Anwar - Conference Experiences">
-    <meta name="twitter:description" content="Tech conferences attended by Ali Anwar — Redis, AWS, Atlassian and more.">
-    <meta name="twitter:image" content="images/echobash_original.png">
+    <meta name="twitter:title" content="Conferences &amp; Community Events - Ali Anwar | echobash.com">
+    <meta name="twitter:description" content="Ali Anwar at developer conferences and community events — Atlassian, AWS, Redis and more. Photos, talks and takeaways.">
+    <meta name="twitter:image" content="https://echobash.com/images/conferences/atlassian/web/group1.jpg">
 
     <link rel="icon" href="images/echobashFav.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .mono { font-family: 'JetBrains Mono', monospace; }
-
-        /* Dot grid overlay */
-        .dot-bg::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            background-image: radial-gradient(circle, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
-            background-size: 28px 28px;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        /* Animations */
-        @keyframes fade-up {
-            from { opacity: 0; transform: translateY(22px); }
-            to   { opacity: 1; transform: translateY(0); }
-        }
-        .fade-up { opacity: 0; animation: fade-up 0.65s ease-out forwards; }
-        .d1 { animation-delay: 0.05s; }
-        .d2 { animation-delay: 0.18s; }
-        .d3 { animation-delay: 0.30s; }
-        .d4 { animation-delay: 0.42s; }
-
-        /* Accent top bars */
-        .accent-bar { height: 3px; width: 100%; display: block; }
-
-        /* Tag pill */
-        .tag { font-size: 11px; padding: 2px 10px; border-radius: 999px; font-weight: 500; }
-
-        /* Hover card lift */
-        .conf-card {
-            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-        }
-        .conf-card:hover { transform: translateY(-3px); }
-
-        /* Stats number */
-        .stat-num { font-size: 28px; font-weight: 800; line-height: 1; }
-
-        /* Uniform conference grid */
-        .conf-grid {
-            display: grid;
-            gap: 22px;
-            grid-template-columns: repeat(3, 1fr);
-        }
-        @media (max-width: 900px) {
-            .conf-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-        @media (max-width: 560px) {
-            .conf-grid { grid-template-columns: 1fr; }
-        }
-        .ev-card {
-            background: rgba(30,41,59,0.6);
-            border: 1px solid rgba(71,85,105,0.5);
-            border-radius: 16px;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            text-decoration: none;
-            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-        }
-        .ev-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 14px 36px rgba(0,0,0,0.35);
-            border-color: rgba(100,116,139,0.65);
-        }
-        .ev-img {
-            height: 210px;
-            overflow: hidden;
-            position: relative;
-            flex-shrink: 0;
-        }
-        .ev-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s ease;
-        }
-        .ev-card:hover .ev-img img { transform: scale(1.05); }
-        .ev-body {
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            flex: 1;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
 </head>
-<body class="bg-slate-900 text-gray-300 antialiased dot-bg">
+<body class="cf">
+<div class="cf-bg"><div class="cf-orb o1"></div><div class="cf-orb o2"></div><div class="cf-orb o3"></div></div>
 
-<div class="relative min-h-screen">
-
-    <!-- Background blobs -->
-    <div class="fixed inset-0 -z-10 overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950"></div>
-        <div class="absolute top-0 -left-4 w-96 h-96 bg-sky-500/8 rounded-full blur-3xl"></div>
-        <div class="absolute top-0 -right-4 w-96 h-96 bg-blue-500/8 rounded-full blur-3xl"></div>
-        <div class="absolute -bottom-8 left-20 w-96 h-96 bg-cyan-500/8 rounded-full blur-3xl"></div>
+<header class="cf-nav">
+    <div class="cf-wrap cf-nav-in">
+        <a href="index.html" class="cf-brand"><img src="images/web/echobash.png" alt="" width="34" height="34"><span><i>~/</i>echobash</span></a>
+        <nav class="cf-links" aria-label="Main"><a href="index.html" class="">Home</a><a href="portfolio.html" class="">Tech Stack</a><a href="work.html" class="">Experience</a><a href="projects.html" class="">Projects</a><a href="certifications.html" class="">Certifications</a><a href="conferences.html" class="on" aria-current="page">Conferences</a><a href="toolkit.html" class="">DevDunia</a></nav>
+        <a class="cf-btn primary" href="https://drive.google.com/file/d/12S1rtN4WiniWz-06fGOFqUMXgOeY4wAU/view" target="_blank" rel="noopener noreferrer">Resume</a>
     </div>
+</header>
 
-    <!-- Nav -->
-    <nav class="absolute top-0 left-0 right-0 z-50 px-4 sm:px-8 py-4">
-        <div class="container mx-auto flex justify-center sm:justify-start">
-            <ul class="flex items-center space-x-2 sm:space-x-3 bg-slate-800/80 backdrop-blur-md border border-slate-700/60 rounded-full px-3 py-2 shadow-lg">
-                <li>
-                    <a href="https://echobash.com" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                        <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
-                        <span>Home</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://echobash.com/portfolio" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                        <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clip-rule="evenodd"></path></svg>
-                        <span>Portfolio (Tech Stack)</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://echobash.com/work" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                        <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
-                        <span>Work Experience</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://echobash.com/projects" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                        <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
-                        <span>Projects</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://echobash.com/certifications" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                        <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
-                        <span>Certifications</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://echobash.com/conferences" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 bg-gradient-to-r from-sky-500 to-blue-600 text-white shadow-md">
-                        <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                        <span>Conferences</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="https://echobash.com/toolkit" class="flex items-center justify-center rounded-full px-3 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 text-slate-300 hover:bg-slate-700/50 hover:text-white">
-                        <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                        <span>Toolkit</span>
-                    </a>
-                </li>
-            </ul>
+<main>
+    <section class="cf-hero cf-wrap">
+        <div class="cf-hero-grid">
+            <div>
+                <span class="cf-kicker"><span class="dot"></span>$ conferences --attended</span>
+                <h1>Always in <span class="cf-grad">the room.</span></h1>
+                <p class="cf-hero-lead">I show up for the developer community — open-source meetups, hands-on workshops and conferences across Delhi NCR. Here's who I met, what I learned, and the photos to prove it.</p>
+                <div class="cf-stats"><div class="cf-stat"><b>3</b><span>events attended</span></div><div class="cf-stat"><b>13</b><span>speakers heard</span></div><div class="cf-stat"><b>3</b><span>cities, Delhi NCR</span></div><div class="cf-stat hl"><b>2nd</b><span>prize, AWS Kiro</span></div></div>
+            </div>
+            <div class="cf-collage">
+                <a href="conferences/atlassian-community-event-2026/" class="cf-polaroid p1"><img src="images/conferences/atlassian/thumb/group1.jpg" alt="Atlassian Community"><figcaption>Atlassian Community</figcaption></a><a href="conferences/redis-released-2025/" class="cf-polaroid p2"><img src="images/conferences/redis-released-2025/thumb/redis-1.jpg" alt="Redis Released"><figcaption>Redis Released</figcaption></a><a href="conferences/reinvent-2025-recap-kiro-workshop/" class="cf-polaroid p3"><img src="images/conferences/kiro-2026/thumb/winners_group.jpg" alt="AWS UG · Gurugram"><figcaption>AWS UG · Gurugram</figcaption></a><a href="conferences/atlassian-community-event-2026/" class="cf-polaroid p4"><img src="images/conferences/atlassian/thumb/code.jpg" alt="Forge deep-dive"><figcaption>Forge deep-dive</figcaption></a>
+                <span class="cf-sticker">🏆 2nd prize · AWS Kiro</span>
+            </div>
         </div>
-    </nav>
+    </section>
 
-    <main class="relative z-10 pt-24 sm:pt-20 pb-24 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-6xl mx-auto">
-
-            <!-- ── Page Header ─────────────────────────────────── -->
-            <div class="fade-up d1 mb-10">
-                <div class="inline-flex items-center gap-2 mb-4">
-                    <span class="mono text-xs text-sky-400 bg-sky-400/10 border border-sky-400/20 px-3 py-1 rounded-full">$ conferences --attended</span>
-                </div>
-                <h1 class="text-4xl font-bold text-white mb-2">Conference Experiences</h1>
-                <p class="text-gray-400 text-base">Where I meet the community, learn, and contribute to the ecosystem.</p>
-            </div>
-
-            <!-- ── Stats Bar ───────────────────────────────────── -->
-            <div class="fade-up d1 grid grid-cols-1 gap-4 mb-10" style="grid-template-columns: repeat(3, 1fr);">
-                <div class="bg-slate-800/50 border border-slate-700/40 rounded-2xl p-5 text-center">
-                    <div class="stat-num text-white mb-1">3</div>
-                    <div class="text-xs text-gray-400">Events Attended</div>
-                </div>
-                <div class="bg-slate-800/50 border border-slate-700/40 rounded-2xl p-5 text-center">
-                    <div class="stat-num text-white mb-1">3</div>
-                    <div class="text-xs text-gray-400">Cities</div>
-                </div>
-                <div class="bg-slate-800/50 border border-slate-700/40 rounded-2xl p-5 text-center">
-                    <div class="stat-num text-sky-400 mb-1">↑</div>
-                    <div class="text-xs text-gray-400">Growing</div>
-                </div>
-            </div>
-
-            <!-- ── Conferences Grid ────────────────────────────── -->
-            <div class="fade-up d2 mb-16">
-                <div class="conf-grid">
-
-                    <!-- Atlassian -->
-                    <a href="https://echobash.com/conferences/atlassian-community-event-2026" class="ev-card group">
-                        <div class="ev-img">
-                            <img src="images/conferences/atlassian/group1.jpg" alt="Atlassian Community Event 2026">
-                            <div style="position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(to top, rgba(15,23,42,0.72) 0%, transparent 55%);"></div>
-                            <div style="position:absolute;top:12px;left:12px;width:36px;height:36px;background:white;border-radius:10px;padding:6px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,0.3);">
-                                <svg viewBox="0 0 56 56" fill="none">
+    <section class="cf-timeline cf-wrap" aria-label="Events">
+        <div class="cf-section-title cf-reveal">
+            <div><span class="cf-eyebrow">// the trail</span><h2>Where I've been</h2><p>Newest first. Tap any event for the full photo set.</p></div>
+        </div>
+        <div class="cf-year cf-reveal"><b>2026</b></div>
+        <article class="cf-event cf-reveal" style="--accent:#2684FF;--accent-2:#6366f1">
+            <a href="conferences/atlassian-community-event-2026/" class="cf-mosaic" aria-label="See photos from Atlassian Community Event 2026"><div class="m"><img src="images/conferences/atlassian/thumb/group1.jpg" alt="The crew at Atlassian Community Faridabad" loading="lazy"><span class="badge cf-logo"><svg viewBox="0 0 56 56" fill="none">
                                     <path d="M24.9 27.1c-.9-1-2.1-.9-2.7.2L12.8 44.3c-.5.9 0 1.9 1 1.9h14.7s.6-.1 1.1-.7c3.3-5 1.8-13-4.7-18.4z" fill="#0052CC"/>
                                     <path d="M28 7.3C17.4 22.9 20.1 34.2 24.1 41.5h14.5s.7-.1 1.1-.6c.5-.7.4-1.8-.2-2.6C32 29.7 32.1 22 36.9 7.7c.5-1.5-.8-2.8-2.2-2.8-1.7 0-3.6.9-4.7 2.4H28z" fill="#2684FF"/>
-                                </svg>
-                            </div>
-                            <div style="position:absolute;top:12px;right:12px;">
-                                <span class="tag" style="background:rgba(16,185,129,0.2);color:#6ee7b7;border:1px solid rgba(16,185,129,0.3);">Most Recent</span>
-                            </div>
-                        </div>
-                        <span style="display:block;height:3px;background:linear-gradient(90deg,#0052CC,#2684FF);"></span>
-                        <div class="ev-body">
-                            <div style="margin-bottom:10px;">
-                                <span class="tag" style="background:rgba(0,82,204,0.12);color:#93c5fd;border:1px solid rgba(0,82,204,0.25);">Community Event</span>
-                            </div>
-                            <h3 style="font-size:17px;font-weight:700;color:white;margin-bottom:10px;line-height:1.3;" class="group-hover:text-blue-300 transition-colors duration-200">Atlassian Community Event 2026</h3>
-                            <div class="mono" style="display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:#9ca3af;margin-bottom:12px;">
-                                <span style="display:inline-flex;align-items:center;gap:4px;white-space:nowrap;">
-                                    <svg width="11" height="11" style="color:#38bdf8;flex-shrink:0;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                                    Faridabad, Delhi NCR
-                                </span>
-                                <span style="display:inline-flex;align-items:center;gap:4px;white-space:nowrap;">
-                                    <svg width="11" height="11" style="color:#60a5fa;flex-shrink:0;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                                    May 2, 2026
-                                </span>
-                            </div>
-                            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
-                                <span class="tag" style="background:rgba(51,65,85,0.6);color:#cbd5e1;border:1px solid rgba(71,85,105,0.4);">Forge</span>
-                                <span class="tag" style="background:rgba(51,65,85,0.6);color:#cbd5e1;border:1px solid rgba(71,85,105,0.4);">Rovo AI</span>
-                                <span class="tag" style="background:rgba(51,65,85,0.6);color:#cbd5e1;border:1px solid rgba(71,85,105,0.4);">Automation</span>
-                            </div>
-                            <p style="font-size:12px;color:#9ca3af;line-height:1.65;flex:1;margin-bottom:16px;">
-                                Explored Atlassian Forge as a programmable extensibility layer for Jira — real-world automation gaps, third-party APIs, and Rovo AI in engineering workflows.
-                            </p>
-                            <div class="group-hover:text-blue-300 transition-colors" style="display:flex;align-items:center;gap:6px;font-size:13px;color:#60a5fa;font-weight:600;padding-top:14px;border-top:1px solid rgba(71,85,105,0.4);">
-                                Read Experience
-                                <svg width="14" height="14" class="group-hover:translate-x-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                            </div>
-                        </div>
-                    </a>
-
-                    <!-- Redis -->
-                    <a href="https://echobash.com/conferences/redis-released-2025" class="ev-card group">
-                        <div class="ev-img">
-                            <img src="images/conferences/redis-released-2025/redis-1.jpg" alt="Redis® Released 2025">
-                            <div style="position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(to top, rgba(15,23,42,0.72) 0%, transparent 55%);"></div>
-                            <div style="position:absolute;top:12px;left:12px;width:36px;height:36px;background:white;border-radius:10px;padding:6px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,0.3);">
-                                <svg viewBox="0 0 128 128">
-                                    <path fill="#A41E11" d="M106.9 62.7c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8-4.4-2.1-31.7-13.1-36.7-15.5-2.5-1.2-3.8-2.2-3.8-3.1v-9.4s35.6-7.8 41.4-9.8c5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 34.2 7.1 39 8.8v9.3c.1.9-1 1.9-3.5 3.2z"></path><path fill="#D82C20" d="M106.9 53.3c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8C53.5 68 26.2 57 21.2 54.6c-4.9-2.4-5-4-.2-5.9 4.8-1.9 32.1-12.6 37.8-14.6 5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 30.5 12 35.3 13.7 5 1.8 5.2 3.2.2 5.8z"></path><path fill="#fff" d="M76.2 13l-8.1.8-1.8 4.4-2.9-4.9-9.3-.8L61 10l-2-3.8 6.5 2.5 6.1-2-1.7 4zM65.8 34.1l-15-6.3 21.6-3.3z"></path><ellipse fill="#fff" cx="45" cy="19.9" rx="11.5" ry="4.5"></ellipse><path fill="#7A0C00" d="M85.7 14.2l12.8 5-12.8 5.1z"></path><path fill="#AD2115" d="M71.6 19.8l14.1-5.6v10.1l-1.3.5z"></path>
-                                </svg>
-                            </div>
-                            <div style="position:absolute;top:12px;right:12px;">
-                                <span class="tag" style="background:rgba(16,185,129,0.15);color:#6ee7b7;border:1px solid rgba(16,185,129,0.25);">Attended</span>
-                            </div>
-                        </div>
-                        <span style="display:block;height:3px;background:linear-gradient(90deg,#CC0000,#FF6B35);"></span>
-                        <div class="ev-body">
-                            <div style="margin-bottom:10px;">
-                                <span class="tag" style="background:rgba(204,0,0,0.12);color:#fca5a5;border:1px solid rgba(204,0,0,0.25);">Conference</span>
-                            </div>
-                            <h3 style="font-size:17px;font-weight:700;color:white;margin-bottom:10px;line-height:1.3;" class="group-hover:text-sky-300 transition-colors duration-200">Redis® Released 2025</h3>
-                            <div class="mono" style="display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:#9ca3af;margin-bottom:12px;">
-                                <span style="display:inline-flex;align-items:center;gap:4px;white-space:nowrap;">
-                                    <svg width="11" height="11" style="color:#38bdf8;flex-shrink:0;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                                    Leela Ambience, New Delhi
-                                </span>
-                                <span style="display:inline-flex;align-items:center;gap:4px;white-space:nowrap;">
-                                    <svg width="11" height="11" style="color:#60a5fa;flex-shrink:0;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                                    January 2025
-                                </span>
-                            </div>
-                            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
-                                <span class="tag" style="background:rgba(51,65,85,0.5);color:#94a3b8;border:1px solid rgba(71,85,105,0.35);">Caching</span>
-                                <span class="tag" style="background:rgba(51,65,85,0.5);color:#94a3b8;border:1px solid rgba(71,85,105,0.35);">AI Systems</span>
-                                <span class="tag" style="background:rgba(51,65,85,0.5);color:#94a3b8;border:1px solid rgba(71,85,105,0.35);">Performance</span>
-                            </div>
-                            <p style="font-size:12px;color:#9ca3af;line-height:1.65;flex:1;margin-bottom:16px;">
-                                Modern AI systems and the latest in Redis technology. Connected with practitioners on caching strategies and real-world scaling patterns.
-                            </p>
-                            <div class="group-hover:text-sky-300 transition-colors" style="display:flex;align-items:center;gap:6px;font-size:13px;color:#38bdf8;font-weight:600;padding-top:14px;border-top:1px solid rgba(71,85,105,0.4);">
-                                Read Experience
-                                <svg width="14" height="14" class="group-hover:translate-x-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                            </div>
-                        </div>
-                    </a>
-
-                    <!-- Kiro -->
-                    <a href="https://echobash.com/conferences/reinvent-2025-recap-kiro-workshop" class="ev-card group">
-                        <div class="ev-img">
-                            <img src="images/conferences/kiro-2026/winner-solo-thumbnail.jpeg" alt="Amazon Kiro Workshop 2026">
-                            <div style="position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(to top, rgba(15,23,42,0.72) 0%, transparent 55%);"></div>
-                            <div style="position:absolute;top:12px;left:12px;width:36px;height:36px;background:white;border-radius:10px;padding:5px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,0.3);">
-                                <svg viewBox="0 0 128 128">
+                                </svg></span></div><div class="m"><img src="images/conferences/atlassian/thumb/solo.jpg" alt="At the Atlassian Community booth" loading="lazy"></div><div class="m"><img src="images/conferences/atlassian/thumb/code.jpg" alt="Forge manifest.yml deep-dive, live on screen" loading="lazy"><span class="more"><span>+1<small>more photos</small></span></span></div></a>
+            <div class="cf-event-body">
+                <div class="cf-event-head"><span class="cf-pill accent">Community Event</span><span class="cf-pill live">● Most recent</span></div>
+                <h2><a href="conferences/atlassian-community-event-2026/">Atlassian Community Event 2026</a></h2>
+                <div class="cf-meta"><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>May 2, 2026</span><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Faridabad, Delhi NCR</span><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Atlassian Community Faridabad</span></div>
+                <p class="cf-event-desc">Explored Atlassian Forge as a programmable extensibility layer for Jira — real-world automation gaps, third-party APIs, and Rovo AI in engineering workflows.</p>
+                <div class="cf-highlight"><span class="q">“</span><span>Native Jira automation breaks down fast in real engineering environments. Forge shifts it from configuration to proper programming.</span></div>
+                <div class="cf-tags"><span class="cf-tag">Forge</span><span class="cf-tag">Rovo AI</span><span class="cf-tag">Jira Automation</span><span class="cf-tag">Third-party APIs</span></div>
+                <div class="cf-event-foot">
+                    <a href="conferences/atlassian-community-event-2026/" class="cf-read">See the photos &amp; recap <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+                    <span class="cf-count">4 photos · 1 speaker</span>
+                </div>
+            </div>
+        </article>
+        <article class="cf-event cf-reveal flip" style="--accent:#FF9900;--accent-2:#f43f5e">
+            <a href="conferences/reinvent-2025-recap-kiro-workshop/" class="cf-mosaic" aria-label="See photos from Amazon Kiro Workshop 2026"><div class="m"><img src="images/conferences/kiro-2026/thumb/winners_group.jpg" alt="The workshop crew at AWS Office, Gurugram" loading="lazy"><span class="badge cf-logo"><svg viewBox="0 0 128 128">
                                     <path fill="#252f3e" d="M36.379 53.64c0 1.56.168 2.825.465 3.75.336.926.758 1.938 1.347 3.032.207.336.293.672.293.969 0 .418-.254.84-.8 1.261l-2.653 1.77c-.379.25-.758.379-1.093.379-.422 0-.844-.211-1.266-.59a13.28 13.28 0 0 1-1.516-1.98 34.153 34.153 0 0 1-1.304-2.485c-3.282 3.875-7.41 5.813-12.38 5.813-3.535 0-6.355-1.012-8.421-3.032-2.063-2.023-3.114-4.718-3.114-8.086 0-3.578 1.262-6.484 3.833-8.671 2.566-2.192 5.976-3.286 10.316-3.286 1.43 0 2.902.125 4.46.336 1.56.211 3.161.547 4.845.926v-3.074c0-3.2-.676-5.43-1.98-6.734C26.061 32.633 23.788 32 20.546 32c-1.473 0-2.988.168-4.547.547a33.416 33.416 0 0 0-4.547 1.433c-.676.293-1.18.461-1.473.547-.296.082-.507.125-.675.125-.59 0-.883-.422-.883-1.304v-2.063c0-.676.082-1.18.293-1.476.21-.293.59-.586 1.18-.883 1.472-.758 3.242-1.39 5.304-1.895 2.063-.547 4.254-.8 6.57-.8 5.008 0 8.672 1.136 11.032 3.41 2.316 2.273 3.492 5.726 3.492 10.359v13.64Zm-17.094 6.403c1.387 0 2.82-.254 4.336-.758 1.516-.508 2.863-1.433 4-2.695.672-.8 1.18-1.684 1.43-2.695.254-1.012.422-2.23.422-3.665v-1.765a34.401 34.401 0 0 0-3.871-.719 31.816 31.816 0 0 0-3.961-.25c-2.82 0-4.883.547-6.274 1.684-1.387 1.136-2.062 2.734-2.062 4.84 0 1.98.504 3.453 1.558 4.464 1.012 1.051 2.485 1.559 4.422 1.559Zm33.809 4.547c-.758 0-1.262-.125-1.598-.422-.34-.254-.633-.84-.887-1.64L40.715 29.98c-.25-.843-.38-1.39-.38-1.687 0-.672.337-1.05 1.013-1.05h4.125c.8 0 1.347.124 1.644.421.336.25.59.84.84 1.64l7.074 27.876 6.57-27.875c.208-.84.462-1.39.797-1.64.34-.255.93-.423 1.688-.423h3.367c.8 0 1.348.125 1.684.422.336.25.633.84.8 1.64l6.653 28.212 7.285-28.211c.25-.84.547-1.39.84-1.64.336-.255.887-.423 1.644-.423h3.914c.676 0 1.055.336 1.055 1.051 0 .21-.043.422-.086.676-.043.254-.125.59-.293 1.05L80.801 62.57c-.254.84-.547 1.387-.887 1.64-.336.255-.883.423-1.598.423h-3.62c-.801 0-1.348-.13-1.684-.422-.34-.297-.633-.844-.801-1.684l-6.527-27.16-6.485 27.117c-.21.844-.46 1.391-.8 1.684-.337.297-.926.422-1.684.422Zm54.105 1.137c-2.187 0-4.379-.254-6.484-.758-2.106-.504-3.746-1.055-4.84-1.684-.676-.379-1.137-.8-1.305-1.18a2.919 2.919 0 0 1-.254-1.18v-2.148c0-.882.336-1.304.97-1.304.25 0 .503.043.757.129.25.082.629.25 1.05.418a23.102 23.102 0 0 0 4.634 1.476c1.683.336 3.324.504 5.011.504 2.653 0 4.715-.465 6.145-1.39 1.433-.926 2.191-2.274 2.191-4 0-1.18-.379-2.145-1.136-2.946-.758-.8-2.192-1.516-4.254-2.191l-6.106-1.895c-3.074-.969-5.348-2.398-6.734-4.293-1.39-1.855-2.106-3.918-2.106-6.105 0-1.77.38-3.328 1.137-4.676a10.829 10.829 0 0 1 3.031-3.453c1.262-.965 2.696-1.684 4.38-2.188 1.683-.504 3.452-.715 5.304-.715.926 0 1.894.043 2.82.168.969.125 1.852.293 2.738.461.84.211 1.641.422 2.399.676.758.254 1.348.504 1.77.758.59.336 1.011.672 1.261 1.05.254.34.379.802.379 1.391v1.98c0 .884-.336 1.348-.969 1.348-.336 0-.883-.171-1.597-.507-2.403-1.094-5.098-1.641-8.086-1.641-2.399 0-4.293.379-5.598 1.18-1.309.797-1.98 2.02-1.98 3.746 0 1.18.421 2.191 1.261 2.988.844.8 2.403 1.602 4.633 2.316l5.98 1.895c3.032.969 5.22 2.316 6.524 4.043 1.305 1.727 1.938 3.707 1.938 5.895 0 1.812-.38 3.453-1.094 4.882-.758 1.434-1.77 2.696-3.074 3.707-1.305 1.051-2.864 1.809-4.672 2.36-1.895.586-3.875.883-6.024.883Zm0 0"></path>
                                     <path fill="#f90" d="M118 73.348c-4.432.063-9.664 1.052-13.621 3.832-1.223.883-1.012 2.062.336 1.894 4.508-.547 14.44-1.726 16.21.547 1.77 2.23-1.976 11.62-3.663 15.79-.504 1.26.59 1.769 1.726.8 7.41-6.231 9.348-19.242 7.832-21.137-.757-.925-4.388-1.79-8.82-1.726zM1.63 75.859c-.927.116-1.347 1.236-.368 2.121 16.508 14.902 38.359 23.872 62.613 23.872 17.305 0 37.43-5.43 51.281-15.66 2.273-1.688.297-4.254-2.02-3.204-15.534 6.57-32.421 9.77-47.788 9.77-22.778 0-44.8-6.273-62.653-16.633-.39-.231-.755-.304-1.064-.266z"></path>
-                                </svg>
-                            </div>
-                            <div style="position:absolute;top:12px;right:12px;">
-                                <span class="tag" style="background:rgba(16,185,129,0.15);color:#6ee7b7;border:1px solid rgba(16,185,129,0.25);">Attended</span>
-                            </div>
-                        </div>
-                        <span style="display:block;height:3px;background:linear-gradient(90deg,#FF9900,#FF6600);"></span>
-                        <div class="ev-body">
-                            <div style="margin-bottom:10px;">
-                                <span class="tag" style="background:rgba(255,153,0,0.12);color:#fcd34d;border:1px solid rgba(255,153,0,0.25);">Workshop</span>
-                            </div>
-                            <h3 style="font-size:17px;font-weight:700;color:white;margin-bottom:10px;line-height:1.3;" class="group-hover:text-sky-300 transition-colors duration-200">Amazon Kiro Workshop 2026</h3>
-                            <div class="mono" style="display:flex;flex-wrap:wrap;gap:12px;font-size:11px;color:#9ca3af;margin-bottom:12px;">
-                                <span style="display:inline-flex;align-items:center;gap:4px;white-space:nowrap;">
-                                    <svg width="11" height="11" style="color:#38bdf8;flex-shrink:0;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                                    AWS Office, Gurugram
-                                </span>
-                                <span style="display:inline-flex;align-items:center;gap:4px;white-space:nowrap;">
-                                    <svg width="11" height="11" style="color:#60a5fa;flex-shrink:0;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                                    February 2025
-                                </span>
-                            </div>
-                            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
-                                <span class="tag" style="background:rgba(51,65,85,0.5);color:#94a3b8;border:1px solid rgba(71,85,105,0.35);">Agentic AI</span>
-                                <span class="tag" style="background:rgba(51,65,85,0.5);color:#94a3b8;border:1px solid rgba(71,85,105,0.35);">Spec-driven Dev</span>
-                                <span class="tag" style="background:rgba(51,65,85,0.5);color:#94a3b8;border:1px solid rgba(71,85,105,0.35);">AWS AI</span>
-                            </div>
-                            <p style="font-size:12px;color:#9ca3af;line-height:1.65;flex:1;margin-bottom:16px;">
-                                Hands-on workshop on agentic AI systems and spec-driven development. Organized by AWS User Group Delhi NCR.
-                            </p>
-                            <div class="group-hover:text-sky-300 transition-colors" style="display:flex;align-items:center;gap:6px;font-size:13px;color:#38bdf8;font-weight:600;padding-top:14px;border-top:1px solid rgba(71,85,105,0.4);">
-                                Read Experience
-                                <svg width="14" height="14" class="group-hover:translate-x-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                            </div>
-                        </div>
-                    </a>
-
+                                </svg></span></div><div class="m"><img src="images/conferences/kiro-2026/thumb/winner-solo.jpg" alt="Receiving 2nd prize at the workshop" loading="lazy"></div><div class="m"><img src="images/conferences/kiro-2026/thumb/Winners-Leaderboard.jpg" alt="Workshop leaderboard — finished 2nd" loading="lazy"></div></a>
+            <div class="cf-event-body">
+                <div class="cf-event-head"><span class="cf-pill accent">Workshop</span><span class="cf-pill" style="color:#fde68a;border-color:rgba(251,191,36,.4);background:rgba(251,191,36,.12)">🏆 2nd prize</span></div>
+                <h2><a href="conferences/reinvent-2025-recap-kiro-workshop/">Amazon Kiro Workshop 2026</a></h2>
+                <div class="cf-meta"><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>February 2026</span><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>AWS Office, Gurugram</span><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>AWS User Group Delhi NCR</span></div>
+                <p class="cf-event-desc">Hands-on workshop on agentic AI systems and spec-driven development with Amazon Kiro. Organized by AWS User Group Delhi NCR — and I won 2nd prize.</p>
+                <div class="cf-highlight"><span class="q">“</span><span>Agents reason and act iteratively. Automation just executes a predefined sequence — specs are what make agents reliable.</span></div>
+                <div class="cf-tags"><span class="cf-tag">Agentic AI</span><span class="cf-tag">Spec-driven Dev</span><span class="cf-tag">Amazon Kiro</span><span class="cf-tag">AWS Bedrock</span></div>
+                <div class="cf-event-foot">
+                    <a href="conferences/reinvent-2025-recap-kiro-workshop/" class="cf-read">See the photos &amp; recap <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+                    <span class="cf-count">3 photos · 3 speakers</span>
                 </div>
             </div>
-
-            <!-- ── Connect ──────────────────────────────────────── -->
-            <div class="fade-up d4">
-                <div class="bg-slate-800/40 border border-slate-700/40 rounded-2xl p-8 text-center" style="background: linear-gradient(135deg, rgba(14,165,233,0.05) 0%, rgba(30,41,59,0.6) 100%);">
-                    <p class="mono text-xs text-sky-400 mb-3">// always open to connect</p>
-                    <h2 class="text-2xl font-bold text-white mb-2">Attending an event in Delhi NCR?</h2>
-                    <p class="text-gray-400 text-sm mb-6">Let's meet, talk tech, and build something together.</p>
-                    <div class="flex flex-wrap justify-center gap-3">
-                        <a href="https://www.linkedin.com/in/echobash/" target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white rounded-xl transition-all duration-200 hover:scale-105"
-                           style="background: linear-gradient(135deg, #2563eb, #4f46e5); box-shadow: 0 4px 14px rgba(37,99,235,0.3);">
-                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
-                            Connect on LinkedIn
-                        </a>
-                        <a href="https://echobash.com/work"
-                           class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-gray-300 hover:text-white rounded-xl transition-all duration-200 hover:scale-105"
-                           style="background: rgba(51,65,85,0.5); border: 1px solid rgba(71,85,105,0.5);">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                            View Work Experience
-                        </a>
-                    </div>
+        </article><div class="cf-year cf-reveal"><b>2025</b></div>
+        <article class="cf-event cf-reveal" style="--accent:#EF4444;--accent-2:#f97316">
+            <a href="conferences/redis-released-2025/" class="cf-mosaic" aria-label="See photos from Redis® Released 2025"><div class="m"><img src="images/conferences/redis-released-2025/thumb/redis-1.jpg" alt="At Redis Released 2025, New Delhi" loading="lazy"><span class="badge cf-logo"><svg viewBox="0 0 128 128">
+                                    <path fill="#A41E11" d="M106.9 62.7c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8-4.4-2.1-31.7-13.1-36.7-15.5-2.5-1.2-3.8-2.2-3.8-3.1v-9.4s35.6-7.8 41.4-9.8c5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 34.2 7.1 39 8.8v9.3c.1.9-1 1.9-3.5 3.2z"></path><path fill="#D82C20" d="M106.9 53.3c-5 2.6-30.7 13.2-36.2 16-5.5 2.9-8.5 2.8-12.8.8C53.5 68 26.2 57 21.2 54.6c-4.9-2.4-5-4-.2-5.9 4.8-1.9 32.1-12.6 37.8-14.6 5.8-2.1 7.8-2.1 12.6-.3 4.9 1.8 30.5 12 35.3 13.7 5 1.8 5.2 3.2.2 5.8z"></path><path fill="#fff" d="M76.2 13l-8.1.8-1.8 4.4-2.9-4.9-9.3-.8L61 10l-2-3.8 6.5 2.5 6.1-2-1.7 4zM65.8 34.1l-15-6.3 21.6-3.3z"></path><ellipse fill="#fff" cx="45" cy="19.9" rx="11.5" ry="4.5"></ellipse><path fill="#7A0C00" d="M85.7 14.2l12.8 5-12.8 5.1z"></path><path fill="#AD2115" d="M71.6 19.8l14.1-5.6v10.1l-1.3.5z"></path>
+                                </svg></span></div><div class="m"><img src="images/conferences/redis-released-2025/thumb/redis-2.jpg" alt="Main stage, Leela Ambience" loading="lazy"></div><div class="m"><img src="images/conferences/redis-released-2025/thumb/redis-6.jpg" alt="A packed keynote hall" loading="lazy"><span class="more"><span>+3<small>more photos</small></span></span></div></a>
+            <div class="cf-event-body">
+                <div class="cf-event-head"><span class="cf-pill accent">Conference</span></div>
+                <h2><a href="conferences/redis-released-2025/">Redis® Released 2025</a></h2>
+                <div class="cf-meta"><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>January 2025</span><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Leela Ambience, New Delhi</span><span><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Redis</span></div>
+                <p class="cf-event-desc">Modern AI systems and the latest in Redis technology. Nine speakers, a packed keynote hall, and good conversations on caching strategies and real-world scaling patterns.</p>
+                <div class="cf-highlight"><span class="q">“</span><span>Faster AI is not bigger models — it's better context engineering.</span></div>
+                <div class="cf-tags"><span class="cf-tag">Context Engineering</span><span class="cf-tag">Vector Search</span><span class="cf-tag">Semantic Caching</span><span class="cf-tag">Active-Active</span></div>
+                <div class="cf-event-foot">
+                    <a href="conferences/redis-released-2025/" class="cf-read">See the photos &amp; recap <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+                    <span class="cf-count">6 photos · 9 speakers</span>
                 </div>
             </div>
-
+        </article>
+        <div class="cf-nextup cf-reveal">
+            <span class="cf-nextup-dot"></span>
+            <div>
+                <span class="cf-eyebrow">// next event loading…</span>
+                <h3>Running a meetup or conference in Delhi NCR?</h3>
+                <p>Open source, backend, AI or cloud — I'm probably already on the RSVP list. Say hi.</p>
+            </div>
+            <a class="cf-btn primary" href="https://www.linkedin.com/in/echobash/" target="_blank" rel="noopener noreferrer"><svg fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>Let's meet</a>
         </div>
-    </main>
+    </section>
 
-    <footer class="relative z-10 p-4 text-center text-xs text-slate-500 mt-4">
-        © 2026 Ali Anwar. All rights reserved.
-    </footer>
+    <section class="cf-moments cf-wrap" aria-label="Photo wall">
+        <div class="cf-section-title cf-reveal">
+            <div><span class="cf-eyebrow">// moments</span><h2>From the floor</h2><p>Every photo, every event. Tap to view full size.</p></div>
+            <div class="cf-filters" role="group" aria-label="Filter photos"><button type="button" class="cf-filter on" data-filter="all" aria-pressed="true">All photos</button><button type="button" class="cf-filter" data-filter="atlassian" aria-pressed="false">Atlassian Community</button><button type="button" class="cf-filter" data-filter="kiro" aria-pressed="false">AWS Kiro Workshop</button><button type="button" class="cf-filter" data-filter="redis" aria-pressed="false">Redis Released</button></div>
+        </div>
+        <div class="cf-masonry"><button type="button" class="cf-shot" data-ev="atlassian" data-lb="wall" data-full="images/conferences/atlassian/web/group1.jpg" data-cap="The crew at Atlassian Community Faridabad" data-sub="Atlassian Community Event 2026 · May 2, 2026" aria-label="Open photo: The crew at Atlassian Community Faridabad"><img src="images/conferences/atlassian/thumb/group1.jpg" alt="The crew at Atlassian Community Faridabad" width="760" height="570" loading="lazy"><span class="cap"><small>Atlassian Community · May 2, 2026</small>The crew at Atlassian Community Faridabad</span></button><button type="button" class="cf-shot" data-ev="kiro" data-lb="wall" data-full="images/conferences/kiro-2026/web/winners_group.jpg" data-cap="The workshop crew at AWS Office, Gurugram" data-sub="Amazon Kiro Workshop 2026 · February 2026" aria-label="Open photo: The workshop crew at AWS Office, Gurugram"><img src="images/conferences/kiro-2026/thumb/winners_group.jpg" alt="The workshop crew at AWS Office, Gurugram" width="760" height="571" loading="lazy"><span class="cap"><small>AWS Kiro Workshop · February 2026</small>The workshop crew at AWS Office, Gurugram</span></button><button type="button" class="cf-shot" data-ev="redis" data-lb="wall" data-full="images/conferences/redis-released-2025/web/redis-1.jpg" data-cap="At Redis Released 2025, New Delhi" data-sub="Redis® Released 2025 · January 2025" aria-label="Open photo: At Redis Released 2025, New Delhi"><img src="images/conferences/redis-released-2025/thumb/redis-1.jpg" alt="At Redis Released 2025, New Delhi" width="570" height="760" loading="lazy"><span class="cap"><small>Redis Released · January 2025</small>At Redis Released 2025, New Delhi</span></button><button type="button" class="cf-shot" data-ev="atlassian" data-lb="wall" data-full="images/conferences/atlassian/web/solo.jpg" data-cap="At the Atlassian Community booth" data-sub="Atlassian Community Event 2026 · May 2, 2026" aria-label="Open photo: At the Atlassian Community booth"><img src="images/conferences/atlassian/thumb/solo.jpg" alt="At the Atlassian Community booth" width="570" height="760" loading="lazy"><span class="cap"><small>Atlassian Community · May 2, 2026</small>At the Atlassian Community booth</span></button><button type="button" class="cf-shot" data-ev="kiro" data-lb="wall" data-full="images/conferences/kiro-2026/web/winner-solo.jpg" data-cap="Receiving 2nd prize at the workshop" data-sub="Amazon Kiro Workshop 2026 · February 2026" aria-label="Open photo: Receiving 2nd prize at the workshop"><img src="images/conferences/kiro-2026/thumb/winner-solo.jpg" alt="Receiving 2nd prize at the workshop" width="567" height="760" loading="lazy"><span class="cap"><small>AWS Kiro Workshop · February 2026</small>Receiving 2nd prize at the workshop</span></button><button type="button" class="cf-shot" data-ev="redis" data-lb="wall" data-full="images/conferences/redis-released-2025/web/redis-2.jpg" data-cap="Main stage, Leela Ambience" data-sub="Redis® Released 2025 · January 2025" aria-label="Open photo: Main stage, Leela Ambience"><img src="images/conferences/redis-released-2025/thumb/redis-2.jpg" alt="Main stage, Leela Ambience" width="760" height="570" loading="lazy"><span class="cap"><small>Redis Released · January 2025</small>Main stage, Leela Ambience</span></button><button type="button" class="cf-shot" data-ev="atlassian" data-lb="wall" data-full="images/conferences/atlassian/web/code.jpg" data-cap="Forge manifest.yml deep-dive, live on screen" data-sub="Atlassian Community Event 2026 · May 2, 2026" aria-label="Open photo: Forge manifest.yml deep-dive, live on screen"><img src="images/conferences/atlassian/thumb/code.jpg" alt="Forge manifest.yml deep-dive, live on screen" width="570" height="760" loading="lazy"><span class="cap"><small>Atlassian Community · May 2, 2026</small>Forge manifest.yml deep-dive, live on screen</span></button><button type="button" class="cf-shot" data-ev="kiro" data-lb="wall" data-full="images/conferences/kiro-2026/web/Winners-Leaderboard.jpg" data-cap="Workshop leaderboard — finished 2nd" data-sub="Amazon Kiro Workshop 2026 · February 2026" aria-label="Open photo: Workshop leaderboard — finished 2nd"><img src="images/conferences/kiro-2026/thumb/Winners-Leaderboard.jpg" alt="Workshop leaderboard — finished 2nd" width="570" height="760" loading="lazy"><span class="cap"><small>AWS Kiro Workshop · February 2026</small>Workshop leaderboard — finished 2nd</span></button><button type="button" class="cf-shot" data-ev="redis" data-lb="wall" data-full="images/conferences/redis-released-2025/web/redis-6.jpg" data-cap="A packed keynote hall" data-sub="Redis® Released 2025 · January 2025" aria-label="Open photo: A packed keynote hall"><img src="images/conferences/redis-released-2025/thumb/redis-6.jpg" alt="A packed keynote hall" width="570" height="760" loading="lazy"><span class="cap"><small>Redis Released · January 2025</small>A packed keynote hall</span></button><button type="button" class="cf-shot" data-ev="atlassian" data-lb="wall" data-full="images/conferences/atlassian/web/group2.jpg" data-cap="Post-session selfie with fellow devs" data-sub="Atlassian Community Event 2026 · May 2, 2026" aria-label="Open photo: Post-session selfie with fellow devs"><img src="images/conferences/atlassian/thumb/group2.jpg" alt="Post-session selfie with fellow devs" width="760" height="570" loading="lazy"><span class="cap"><small>Atlassian Community · May 2, 2026</small>Post-session selfie with fellow devs</span></button><button type="button" class="cf-shot" data-ev="redis" data-lb="wall" data-full="images/conferences/redis-released-2025/web/redis-5.jpg" data-cap="Semantic caching with Redis LangCache" data-sub="Redis® Released 2025 · January 2025" aria-label="Open photo: Semantic caching with Redis LangCache"><img src="images/conferences/redis-released-2025/thumb/redis-5.jpg" alt="Semantic caching with Redis LangCache" width="760" height="570" loading="lazy"><span class="cap"><small>Redis Released · January 2025</small>Semantic caching with Redis LangCache</span></button><button type="button" class="cf-shot" data-ev="redis" data-lb="wall" data-full="images/conferences/redis-released-2025/web/redis-3.jpg" data-cap="This way to the keynote" data-sub="Redis® Released 2025 · January 2025" aria-label="Open photo: This way to the keynote"><img src="images/conferences/redis-released-2025/thumb/redis-3.jpg" alt="This way to the keynote" width="570" height="760" loading="lazy"><span class="cap"><small>Redis Released · January 2025</small>This way to the keynote</span></button><button type="button" class="cf-shot" data-ev="redis" data-lb="wall" data-full="images/conferences/redis-released-2025/web/redis-4.jpg" data-cap="Badge on — Ali Anwar, Echobash" data-sub="Redis® Released 2025 · January 2025" aria-label="Open photo: Badge on — Ali Anwar, Echobash"><img src="images/conferences/redis-released-2025/thumb/redis-4.jpg" alt="Badge on — Ali Anwar, Echobash" width="570" height="760" loading="lazy"><span class="cap"><small>Redis Released · January 2025</small>Badge on — Ali Anwar, Echobash</span></button></div>
+    </section>
 
-</div>
+    <section class="cf-cta cf-wrap">
+        <div class="cf-cta-box cf-reveal">
+            <span class="cf-eyebrow" style="color:#38bdf8">// always open to connect</span>
+            <h2>See you at the next one.</h2>
+            <p>Attending or organising an event in Delhi NCR? Let's meet, talk tech, and build something together.</p>
+            <div class="row">
+                <a class="cf-btn primary" style="--accent:#2563eb;--accent-2:#7c3aed" href="https://www.linkedin.com/in/echobash/" target="_blank" rel="noopener noreferrer"><svg fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>Connect on LinkedIn</a>
+                <a class="cf-btn" href="work.html">View work experience</a>
+            </div>
+        </div>
+    </section>
+</main>
 
-<script>
-    // Trigger animations on scroll
-    const els = document.querySelectorAll('.fade-up');
-    const obs = new IntersectionObserver((entries) => {
-        entries.forEach(e => { if (e.isIntersecting) { e.target.style.animationPlayState = 'running'; obs.unobserve(e.target); } });
-    }, { threshold: 0.08 });
-    els.forEach(el => { el.style.animationPlayState = 'paused'; obs.observe(el); });
-</script>
-
+<footer class="cf-footer">© 2026 Ali Anwar. All rights reserved.</footer>
+<script src="assets/site.js?v=fb76be02" defer></script>
 </body>
 </html>
