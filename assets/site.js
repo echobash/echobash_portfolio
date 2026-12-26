@@ -13,6 +13,20 @@
         onScroll();
     }
 
+    /* ── Mobile / tablet menu ──────────────────────── */
+    var menuBtn = document.querySelector('.cf-menu');
+    if (nav && menuBtn) {
+        var setMenu = function (open) {
+            nav.classList.toggle('open', open);
+            menuBtn.setAttribute('aria-expanded', String(open));
+            menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        };
+        menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+        nav.querySelectorAll('.cf-links a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); } });
+        window.addEventListener('resize', function () { if (window.innerWidth >= 1100) setMenu(false); });
+    }
+
     /* ── Count-up numbers ──────────────────────────── */
     var counters = document.querySelectorAll('[data-count]');
     function countUp(el) {
