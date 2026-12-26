@@ -871,3 +871,22 @@ a.cf-tile.photo:hover img { transform: scale(1.05); }
 .cf-proof-photos span { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 10px 8px; font-size: 12px; font-weight: 700; color: #fff; background: linear-gradient(transparent, rgba(2,6,23,.85)); }
 @media (max-width: 560px) { .cf-proof { padding: 16px; } .cf-proof-photos { gap: 6px; } .cf-proof-photos span { font-size: 10.5px; padding: 14px 6px 6px; } }
 @media (prefers-reduced-motion: reduce) { .cf-proof-photos img { transition: none; } }
+
+/* Single unified role card */
+.h-opt-main { padding: 18px; align-items: flex-start; background: linear-gradient(135deg, rgba(56,189,248,.16), rgba(34,197,94,.10)); }
+.h-opt-main b { font-size: clamp(19px, 1.7vw, 23px); line-height: 1.2; margin-bottom: 4px; }
+.h-opt-main div span { font-size: 13.5px; }
+.h-opt-main em { font-style: normal; display: block; margin: 6px 0 1px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #7dd3fc; }
+.h-opt-main div span:last-child em { color: #86efac; }
+
+/* Hero: scannable stack rows */
+.cf-hero2 .h-lead { margin-bottom: 18px; }
+.h-stack { list-style: none; padding: 0; margin: 0 0 30px; max-width: 600px; display: grid; gap: 8px; }
+.h-stack li { display: grid; grid-template-columns: 118px minmax(0,1fr); align-items: baseline; gap: 14px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, var(--accent) 7%, transparent); border-left: 3px solid var(--accent); }
+.h-stack .k { font-size: 14px; font-weight: 700; color: #fff; white-space: nowrap; }
+.h-stack .v { font-size: 14.5px; line-height: 1.5; color: #cbd5e1; }
+.h-stack .v b { color: #fff; font-weight: 700; }
+@media (max-width: 560px) {
+  .h-stack li { grid-template-columns: 1fr; gap: 2px; padding: 10px 12px; }
+  .h-stack .v { font-size: 14px; }
+}
