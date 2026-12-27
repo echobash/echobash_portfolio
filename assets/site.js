@@ -255,4 +255,178 @@
             });
         });
     });
+
+
+    /* ── Visiting card: "View my card" button or echobash.com/#card ── */
+    (function () {
+  const dlg = document.getElementById('vcDlg');
+  if (!dlg) return;
+  const $ = (id) => document.getElementById(id);
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const PHOTO = 'images/web/ali-card.webp';
+
+  /* Tiny QR encoder: byte mode, error-correction level M, versions 1–6.
+     Returns the dark-module path (in module units, 4-module quiet zone) and the full size. */
+  const qrPath = (text) => {
+    const T = { 1: [16, 10, 1], 2: [28, 16, 1], 3: [44, 26, 1], 4: [64, 18, 2], 5: [86, 24, 2], 6: [108, 16, 4] };
+    const AL = { 1: [], 2: [6, 18], 3: [6, 22], 4: [6, 26], 5: [6, 30], 6: [6, 34] };
+    const EXP = new Array(512), LOG = new Array(256);
+    for (let i = 0, x = 1; i < 255; i++) { EXP[i] = x; LOG[x] = i; x <<= 1; if (x & 256) x ^= 0x11d; }
+    for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
+    const mul = (a, b) => (a && b ? EXP[LOG[a] + LOG[b]] : 0);
+    const ecc = (data, n) => {
+      let g = [1];
+      for (let i = 0; i < n; i++) { const ng = new Array(g.length + 1).fill(0); g.forEach((c, j) => { ng[j] ^= c; ng[j + 1] ^= mul(c, EXP[i]); }); g = ng; }
+      const msg = data.concat(new Array(n).fill(0));
+      for (let i = 0; i < data.length; i++) { const c = msg[i]; if (c) for (let j = 1; j < g.length; j++) msg[i + j] ^= mul(g[j], c); }
+      return msg.slice(data.length);
+    };
+    const bytes = Array.from(new TextEncoder().encode(text));
+    let ver = 1;
+    while (ver < 6 && 12 + 8 * bytes.length > T[ver][0] * 8) ver++;   // 4-bit mode + 8-bit length + data
+    const [total, ecn, nb] = T[ver];
+    let bits = '0100' + bytes.length.toString(2).padStart(8, '0') + bytes.map(b => b.toString(2).padStart(8, '0')).join('');
+    bits += '0'.repeat(Math.min(4, total * 8 - bits.length)); bits += '0'.repeat((8 - bits.length % 8) % 8);
+    const cw = []; for (let i = 0; i < bits.length; i += 8) cw.push(parseInt(bits.slice(i, i + 8), 2));
+    for (let k = 0; cw.length < total; k++) cw.push(k % 2 ? 0x11 : 0xec);
+    const bs = total / nb, blocks = [], ecs = [];
+    for (let i = 0; i < nb; i++) { blocks.push(cw.slice(i * bs, (i + 1) * bs)); ecs.push(ecc(blocks[i], ecn)); }
+    const out = [];
+    for (let i = 0; i < bs; i++) blocks.forEach(b => out.push(b[i]));
+    for (let i = 0; i < ecn; i++) ecs.forEach(e => out.push(e[i]));
+    const stream = out.map(b => b.toString(2).padStart(8, '0')).join('');
+    const n = 17 + 4 * ver;
+    const MASKS = [(r, c) => (r + c) % 2 === 0, (r) => r % 2 === 0, (r, c) => c % 3 === 0, (r, c) => (r + c) % 3 === 0,
+      (r, c) => (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0, (r, c) => (r * c) % 2 + (r * c) % 3 === 0,
+      (r, c) => ((r * c) % 2 + (r * c) % 3) % 2 === 0, (r, c) => ((r + c) % 2 + (r * c) % 3) % 2 === 0];
+    const build = (mask) => {
+      const M = Array.from({ length: n }, () => new Array(n).fill(null));
+      const finder = (r, c) => { for (let dr = -1; dr < 8; dr++) for (let dc = -1; dc < 8; dc++) {
+        const rr = r + dr, cc = c + dc; if (rr < 0 || cc < 0 || rr >= n || cc >= n) continue;
+        M[rr][cc] = ((dr >= 0 && dr <= 6 && (dc === 0 || dc === 6)) || (dc >= 0 && dc <= 6 && (dr === 0 || dr === 6)) || (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4)) ? 1 : 0; } };
+      finder(0, 0); finder(0, n - 7); finder(n - 7, 0);
+      for (let i = 8; i < n - 8; i++) M[6][i] = M[i][6] = i % 2 ? 0 : 1;
+      for (const r of AL[ver]) for (const c of AL[ver]) { if (M[r][c] !== null) continue;
+        for (let dr = -2; dr <= 2; dr++) for (let dc = -2; dc <= 2; dc++) M[r + dr][c + dc] = Math.max(Math.abs(dr), Math.abs(dc)) !== 1 ? 1 : 0; }
+      M[4 * ver + 9][8] = 1;
+      const f1 = [[8, 0], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5], [8, 7], [8, 8], [7, 8], [5, 8], [4, 8], [3, 8], [2, 8], [1, 8], [0, 8]];
+      const f2 = [[n - 1, 8], [n - 2, 8], [n - 3, 8], [n - 4, 8], [n - 5, 8], [n - 6, 8], [n - 7, 8],
+        [8, n - 8], [8, n - 7], [8, n - 6], [8, n - 5], [8, n - 4], [8, n - 3], [8, n - 2], [8, n - 1]];
+      f1.concat(f2).forEach(([r, c]) => { M[r][c] = 0; });
+      const res = M.map(row => row.map(v => v !== null));
+      let idx = 0;
+      for (let c = n - 1, up = true; c > 0; c -= 2, up = !up) {
+        if (c === 6) c--;
+        for (let k = 0; k < n; k++) { const r = up ? n - 1 - k : k;
+          for (const cc of [c, c - 1]) { if (res[r][cc]) continue;
+            const b = idx < stream.length ? +stream[idx] : 0; idx++;
+            M[r][cc] = b ^ (MASKS[mask](r, cc) ? 1 : 0); } }
+      }
+      let v = mask << 10; for (let i = 14; i >= 10; i--) if (v & (1 << i)) v ^= 0x537 << (i - 10);
+      const f = ((mask << 10) | v) ^ 0x5412;    // ECC level M = 00
+      for (let i = 0; i < 15; i++) { const bit = (f >> (14 - i)) & 1; M[f1[i][0]][f1[i][1]] = bit; M[f2[i][0]][f2[i][1]] = bit; }
+      return M;
+    };
+    const penalty = (M) => {
+      let p = 0;
+      for (const grid of [M, M[0].map((_, c) => M.map(r => r[c]))]) for (const row of grid) {
+        let run = 1;
+        for (let i = 1; i <= n; i++) { if (i < n && row[i] === row[i - 1]) run++; else { if (run >= 5) p += run - 2; run = 1; } }
+        const s = row.join(''); p += 40 * ((s.match(/10111010000/g) || []).length + (s.match(/00001011101/g) || []).length);
+      }
+      for (let r = 0; r < n - 1; r++) for (let c = 0; c < n - 1; c++) if (M[r][c] === M[r + 1][c] && M[r][c] === M[r][c + 1] && M[r][c] === M[r + 1][c + 1]) p += 3;
+      const dark = M.flat().reduce((a, b) => a + b, 0); p += 10 * Math.floor(Math.abs(dark * 20 - n * n * 10) / (n * n));
+      return p;
+    };
+    let best = null, bestP = Infinity;
+    for (let m = 0; m < 8; m++) { const M = build(m), pp = penalty(M); if (pp < bestP) { bestP = pp; best = M; } }
+    let d = '';
+    best.forEach((row, r) => row.forEach((v, c) => { if (v) d += `M${c + 4} ${r + 4}h1v1h-1z`; }));
+    return { d, size: n + 8 };
+  };
+  const makeQr = qrPath;
+
+  function flipCard(back = !$('vc').classList.contains('flip')) {
+    $('vc').classList.toggle('flip', back);
+    $('vcFront').inert = back; $('vcBack').inert = !back;
+  }
+  function openMsg() {
+    $('vcPhoto').style.backgroundImage = `url(${PHOTO})`;
+    if (dlg.open) return;
+    if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+    flipCard(false);
+  }
+  document.querySelectorAll('[data-vc-open]').forEach((b) => b.addEventListener('click', openMsg));
+  $('vcClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  // closing drops #card from the address bar, so the link can be opened again
+  dlg.addEventListener('close', () => { if (location.hash === '#card') history.replaceState(null, '', location.pathname + location.search); });
+  $('vcFlip').addEventListener('click', () => flipCard());
+
+  // contact QR on the back
+  try {
+    const { d, size } = makeQr('MECARD:N:Ali Anwar;TEL:+917018002648;EMAIL:anwarali377@gmail.com;URL:echobash.com;;');
+    $('vcQr').setAttribute('viewBox', `0 0 ${size} ${size}`); $('vcQr').querySelector('path').setAttribute('d', d);
+  } catch (e) { $('vcQr').remove(); dlg.querySelector('.vc-scan').remove(); }
+
+  // the card leans towards the mouse, and its shine follows
+  const tilt = $('vcTilt'), dock = $('vcDock'), icons = [...dock.children], url = $('vcUrl');
+  const lean = (rx, ry) => { tilt.style.setProperty('--rx', rx + 'deg'); tilt.style.setProperty('--ry', ry + 'deg'); };
+  dlg.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse' || reduced.matches) return;
+    const nx = e.clientX / innerWidth - .5, ny = e.clientY / innerHeight - .5;
+    lean(ny * -12, nx * 16);
+    tilt.style.setProperty('--gx', (nx + .5) * 100 + '%'); tilt.style.setProperty('--gy', (ny + .5) * 100 + '%');
+    // icons swell near the pointer, like a dock
+    const r = dock.getBoundingClientRect(), near = e.clientY > r.top - 10 && e.clientY < r.bottom + 10;
+    icons.forEach((a, i) => {
+      const dx = Math.abs(e.clientX - (r.left + (i % 8 + .5) * r.width / 8));
+      a.style.setProperty('--s', near && r.width > 450 ? 1 + .42 * Math.max(0, 1 - dx / 120) : 1);
+    });
+  });
+  dlg.addEventListener('pointerleave', () => lean(0, 0));
+
+  // the prompt types out whichever link you point at
+  const idle = matchMedia('(hover: hover)').matches ? 'hover_an_icon' : 'tap_an_icon';
+  let typing = 0;
+  const type = (txt) => {
+    clearInterval(typing);
+    if (reduced.matches) { url.textContent = txt; return; }
+    let i = 0; url.textContent = '';
+    typing = setInterval(() => { url.textContent = txt.slice(0, ++i); if (i >= txt.length) clearInterval(typing); }, 14);
+  };
+  url.textContent = idle;
+  icons.forEach((a) => { a.addEventListener('pointerenter', () => type(a.dataset.url)); a.addEventListener('focus', () => type(a.dataset.url)); });
+  dock.addEventListener('pointerleave', () => type(idle));
+  dlg.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied!'; }
+    catch (e) { getSelection().selectAllChildren(b.previousElementSibling); b.textContent = 'Selected'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1500);
+  }));
+
+  // echobash.com/#card opens the card directly
+  const fromHash = () => { if (location.hash === '#card') openMsg(); };
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+    })();
+
+    /* ── Profile panel dock: icons swell near the mouse, like the macOS Dock ── */
+    var hDock = document.querySelector('.h-dock');
+    if (hDock && !reduceMotion) {
+        var hIcons = [].slice.call(hDock.querySelectorAll('a'));
+        var hCard = hDock.closest('.h-card') || hDock;
+        hCard.addEventListener('pointermove', function (e) {
+            if (e.pointerType !== 'mouse') return;
+            var r = hDock.getBoundingClientRect();
+            var near = e.clientY > r.top - 24 && e.clientY < r.bottom + 12 && e.clientX > r.left - 30 && e.clientX < r.right + 30;
+            hIcons.forEach(function (a) {
+                var b = a.getBoundingClientRect();
+                var dx = Math.abs(e.clientX - (b.left + b.width / 2));
+                a.style.setProperty('--s', near ? 1 + 0.45 * Math.max(0, 1 - dx / 90) : 1);
+            });
+        });
+        hCard.addEventListener('pointerleave', function () {
+            hIcons.forEach(function (a) { a.style.setProperty('--s', 1); });
+        });
+    }
 })();
