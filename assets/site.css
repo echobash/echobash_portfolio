@@ -1021,3 +1021,25 @@ a.cf-tile.photo:hover img { transform: scale(1.05); }
 }
 .h-opt-main { align-items: center; } .h-opt-main b { margin-bottom: 0; }
 .cf-solved-num b { white-space: nowrap; }
+
+/* Resume page */
+.rs-top { padding-top: 130px; padding-bottom: 24px; display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.rs-top h1 { font-size: clamp(36px, 5vw, 54px); font-weight: 800; line-height: 1.05; margin: 16px 0 10px; }
+.rs-top .lead { color: var(--muted); font-size: 17px; }
+.rs-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.rs-wrap { padding-bottom: 60px; }
+.rs-view { display: block; width: 100%; height: min(1200px, calc(100vh - 120px)); min-height: 560px; border-radius: 16px; border: 1px solid var(--line); background: #fff; box-shadow: 0 24px 60px rgba(0,0,0,.4); }
+.rs-fallback { height: 100%; min-height: 260px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 32px 20px; text-align: center; background: var(--card); border-radius: 16px; color: var(--text); }
+.rs-fallback-ic { font-size: 40px; }
+.rs-fallback p b { display: block; font-size: 18px; color: #fff; }
+.rs-fallback p span { display: block; margin-top: 6px; color: var(--muted); font-size: 14px; }
+.rs-fallback .rs-actions { justify-content: center; }
+.rs-mobile { display: none; }
+@media (max-width: 760px) {
+  .rs-top { padding-top: 104px; }
+  .rs-view { display: none; }
+  .rs-mobile { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 32px 20px; text-align: center; border-radius: 16px; background: var(--card); border: 1px solid var(--line); }
+  .rs-mobile p b { display: block; font-size: 18px; color: #fff; }
+  .rs-mobile p span { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; }
+  .rs-mobile .cf-btn { width: 100%; justify-content: center; }
+}
