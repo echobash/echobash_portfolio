@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>My Kit - Ali Anwar</title>
+    <meta name="description" content="Personal kit: messages, form answers, files and bios.">
+    <link rel="canonical" href="https://echobash.com/kit">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="stylesheet" href="assets/site.css?v=701a3ece">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://echobash.com/kit">
+    <meta property="og:title" content="My Kit - Ali Anwar">
+    <meta property="og:description" content="Personal kit: messages, form answers, files and bios.">
+    <meta property="og:image" content="https://echobash.com/images/echobash_square.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://echobash.com/kit">
+    <meta name="twitter:title" content="My Kit - Ali Anwar">
+    <meta name="twitter:description" content="Personal kit: messages, form answers, files and bios.">
+    <meta name="twitter:image" content="https://echobash.com/images/echobash_square.jpg">
+
+    <link rel="icon" href="images/echobashFav.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+</head>
+<body class="cf">
+<div class="cf-bg"><div class="cf-orb o1"></div><div class="cf-orb o2"></div><div class="cf-orb o3"></div></div>
+
+<header class="cf-nav">
+    <div class="cf-wrap cf-nav-in">
+        <a href="index.html" class="cf-brand"><img src="images/web/echobash_logo.jpg" alt="" width="34" height="34"><span><i>~/</i>echobash</span></a>
+        <nav class="cf-links" id="site-links" aria-label="Main"><a href="index.html" class="">Home</a><a href="portfolio.html" class="">Tech Stack</a><a href="work.html" class="">Experience</a><a href="projects.html" class="">Projects</a><a href="certifications.html" class="">Certifications</a><a href="conferences.html" class="">Conferences</a><a href="toolkit.html" class="">DevDunia</a><a href="https://chalo.echobash.com" target="_blank" rel="noopener" title="Chalo - office time calculator">Chalo</a></nav>
+        <a class="cf-btn primary" href="resume.html">Resume</a>
+        <button class="cf-menu" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+</header>
+
+
+<main class="kit">
+    <section class="cf-wrap kit-top">
+        <span class="cf-kicker"><span class="dot"></span>$ cd ~/kit</span>
+        <h1>My kit</h1>
+        <p class="lead">Copy, download, send. Templates, form answers, files and bios in one place.</p>
+        <nav class="kit-toc" aria-label="On this page">
+            <a href="#templates" class="s-tpl"><span aria-hidden="true">✍️</span>Templates</a>
+            <a href="#fields" class="s-fields"><span aria-hidden="true">📋</span>Form fields</a>
+            <a href="#files" class="s-files"><span aria-hidden="true">📁</span>Files</a>
+            <a href="#bios" class="s-bios"><span aria-hidden="true">🪪</span>Bios</a>
+        </nav>
+    </section>
+
+    <section class="cf-wrap kit-sec" id="templates">
+        <div class="kit-h s-tpl"><span class="kit-ic" aria-hidden="true">✍️</span><div><h2>Templates</h2><p>Outreach, recruiter replies and cover letters. Pick, fill, copy.</p></div></div>
+        <div class="kit-cats" id="t-cats" role="tablist" aria-label="Template category"></div>
+        <div class="kit-msg" id="t-builder">
+            <div class="kit-msg-in">
+                <label class="kit-field kit-field-type" id="t-sit-wrap"><span>Situation</span><select id="t-sit"></select></label>
+                <div class="kit-field"><span>Format</span><div class="kit-seg" id="t-fmt" role="radiogroup" aria-label="Format"></div></div>
+                <div class="kit-grid2">
+                    <label class="kit-field" id="w-name"><span id="l-name">Their first name</span><input id="f-name" type="text" placeholder="Priya" autocomplete="off"></label>
+                    <label class="kit-field" id="w-company"><span id="l-company">Company</span><input id="f-company" type="text" placeholder="Razorpay" autocomplete="off"></label>
+                    <label class="kit-field" id="w-role"><span id="l-role">Role</span><input id="f-role" type="text" placeholder="Senior Backend Engineer" autocomplete="off" value="Senior Backend Engineer"></label>
+                    <label class="kit-field" id="w-link"><span id="l-link">Job link or ID <em>optional</em></span><input id="f-link" type="text" placeholder="https://… or JR-1234" autocomplete="off"></label>
+                    <label class="kit-field" id="w-slot"><span id="l-slot">When you're free</span><input id="f-slot" type="text" placeholder="Tuesday, 4–6 PM" autocomplete="off"></label>
+                </div>
+                <label class="kit-field" id="w-why"><span>Why this company <em>optional, one sentence</em></span><textarea id="f-why" rows="2" placeholder="e.g. I've followed your engineering blog on scaling payments and would love to work on that."></textarea></label>
+                <p class="kit-hint" id="t-nofields" hidden>Nothing to fill in. Just copy it.</p>
+                <button class="kit-reset" type="button" id="t-clear">↺ Clear the fields</button>
+            </div>
+            <div class="kit-msg-out">
+                <div class="kit-msg-bar"><b id="t-title">Message</b><span id="t-count" class="kit-count"></span></div>
+                <div class="kit-subject" id="t-subject-wrap" hidden>
+                    <span>Subject</span><input id="t-subject" type="text" aria-label="Email subject, editable">
+                    <button class="kit-copy" type="button" data-copy-target="#t-subject">Copy</button>
+                </div>
+                <textarea id="t-text" spellcheck="true" aria-label="Template text, editable"></textarea>
+                <div class="kit-msg-foot"><span id="t-hint" class="kit-hint"></span>
+                    <div class="kit-msg-btns">
+                        <button class="cf-btn" type="button" id="t-print" hidden><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 9V3h12v6M6 18H4a1 1 0 01-1-1v-6a2 2 0 012-2h14a2 2 0 012 2v6a1 1 0 01-1 1h-2M7 14h10v7H7z"/></svg>Save as PDF</button>
+                        <button class="cf-btn primary" type="button" data-copy-target="#t-text"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" stroke-width="2"/><path stroke-width="2" stroke-linecap="round" d="M5 15V6a2 2 0 012-2h9"/></svg><span>Copy</span></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cf-wrap kit-sec" id="fields">
+        <div class="kit-h s-fields"><span class="kit-ic" aria-hidden="true">📋</span><div><h2>Form fields</h2><p>For job portals and application forms. Click any field to copy it.</p></div></div>
+        <div class="kit-fields">
+            <div class="kit-group g-contact"><h3><span aria-hidden="true">📇</span>Contact</h3>
+                <!--email_off--><button type="button" data-copy="anwarali377@gmail.com"><span>Email</span><b>anwarali377@gmail.com</b></button><!--/email_off-->
+                <button type="button" data-copy="+91 7018002648"><span>Phone</span><b>+91 7018002648</b></button>
+                <button type="button" data-copy="7018002648"><span>Phone, 10 digits</span><b>7018002648</b></button>
+                <button type="button" data-copy="https://www.linkedin.com/in/echobash/"><span>LinkedIn</span><b>linkedin.com/in/echobash</b></button>
+                <button type="button" data-copy="https://github.com/echobash"><span>GitHub</span><b>github.com/echobash</b></button>
+                <button type="button" data-copy="https://echobash.com"><span>Portfolio</span><b>echobash.com</b></button>
+                <button type="button" data-copy="https://echobash.com/resume"><span>Resume link</span><b>echobash.com/resume</b></button>
+                <button type="button" data-copy="https://leetcode.com/u/echobash/"><span>LeetCode</span><b>leetcode.com/u/echobash</b></button>
+            </div>
+            <div class="kit-group g-job"><h3><span aria-hidden="true">💼</span>Current job</h3>
+                <button type="button" data-copy="Senior Platform Engineer"><span>Title</span><b>Senior Platform Engineer</b></button>
+                <button type="button" data-copy="DTDC Express Ltd."><span>Company</span><b>DTDC Express Ltd.</b></button>
+                <button type="button" data-copy="June 2025"><span>Since</span><b>June 2025</b></button>
+                <button type="button" id="exp-full" data-copy=""><span>Total experience</span><b>…</b></button>
+                <button type="button" id="exp-years" data-copy=""><span>Years</span><b>…</b></button>
+                <button type="button" id="exp-months" data-copy=""><span>+ months</span><b>…</b></button>
+                <button type="button" data-copy="15 days"><span>Notice period</span><b>15 days</b></button>
+                <button type="button" data-copy="Gurugram, Haryana"><span>Current location</span><b>Gurugram, Haryana</b></button>
+                <button type="button" data-copy="Delhi NCR, Bengaluru, Anywhere in India"><span>Preferred locations</span><b>Delhi NCR, Bengaluru, Anywhere in India</b></button>
+                <button type="button" data-copy="Remote, Hybrid, On-site"><span>Work mode</span><b>Remote, Hybrid, On-site</b></button>
+            </div>
+            <div class="kit-group g-edu"><h3><span aria-hidden="true">🎓</span>Education</h3>
+                <button type="button" data-copy="National Institute of Technology, Hamirpur"><span>College</span><b>National Institute of Technology, Hamirpur</b></button>
+                <button type="button" data-copy="B.Tech"><span>Degree</span><b>B.Tech</b></button>
+                <button type="button" data-copy="Computer Science and Engineering"><span>Branch</span><b>Computer Science and Engineering</b></button>
+                <button type="button" data-copy="2014"><span>Start year</span><b>2014</b></button>
+                <button type="button" data-copy="2018"><span>Graduation year</span><b>2018</b></button>
+                <button type="button" data-copy="7.1"><span>CGPA</span><b>7.1 / 10</b></button>
+            </div>
+            <div class="kit-group wide g-skills"><h3><span aria-hidden="true">🛠️</span>Skills</h3>
+                <button type="button" data-copy="Python, Django, PHP, Laravel, AWS, Docker, CI/CD, MySQL, PostgreSQL, Redis, REST APIs, Microservices, Keycloak, AWS Secrets Manager, VAPT, LangChain"><span>Key skills · comma separated</span><b>Python, Django, PHP, Laravel, AWS, Docker, CI/CD, MySQL, PostgreSQL, Redis, REST APIs, Microservices, Keycloak, AWS Secrets Manager, VAPT, LangChain</b></button>
+                <button type="button" data-copy="Python, Django, PHP, Laravel, AWS, Docker, MySQL, PostgreSQL, Redis, Microservices"><span>Top 10 · for skill-limit fields</span><b>Python, Django, PHP, Laravel, AWS, Docker, MySQL, PostgreSQL, Redis, Microservices</b></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="cf-wrap kit-sec" id="files">
+        <div class="kit-h s-files"><span class="kit-ic" aria-hidden="true">📁</span><div><h2>Files</h2><p>Download and attach.</p></div></div>
+        <div class="kit-files">
+            <article class="kit-shot doc">
+                <a class="kit-shot-pv" href="assets/Ali_Anwar_Resume_2027.pdf" target="_blank" rel="noopener" aria-label="Open Resume full size"><img src="kit/resume-preview.jpg" alt="First page of the resume" loading="lazy" width="707" height="1000" style="object-position:50% 0%"><span class="kit-shot-zoom" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 4h6v6m0-6L10 14M19 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2h4"/></svg></span></a>
+                <div class="kit-shot-b">
+                    <div><span class="kit-shot-tag">PDF</span><b>Resume</b><small>1 page · ATS-friendly</small></div>
+                    <a class="kit-shot-dl" href="assets/Ali_Anwar_Resume_2027.pdf" download="Ali_Anwar_Resume.pdf" aria-label="Download Resume"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg></a>
+                </div>
+            </article>
+            <article class="kit-shot photo sq">
+                <a class="kit-shot-pv" href="kit/ali-anwar-headshot.jpg" target="_blank" rel="noopener" aria-label="Open Headshot full size"><img src="kit/ali-anwar-headshot.jpg" alt="Headshot of Ali Anwar" loading="lazy" width="1000" height="1000"><span class="kit-shot-zoom" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 4h6v6m0-6L10 14M19 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2h4"/></svg></span></a>
+                <div class="kit-shot-b">
+                    <div><span class="kit-shot-tag">JPG</span><b>Headshot</b><small>1000 × 1000 · square</small></div>
+                    <a class="kit-shot-dl" href="kit/ali-anwar-headshot.jpg" download aria-label="Download Headshot"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg></a>
+                </div>
+            </article>
+            <article class="kit-shot photo">
+                <a class="kit-shot-pv" href="kit/ali-anwar-portrait.jpg" target="_blank" rel="noopener" aria-label="Open Portrait full size"><img src="kit/ali-anwar-portrait.jpg" alt="Portrait of Ali Anwar" loading="lazy" width="1329" height="1600" style="object-position:50% 18%"><span class="kit-shot-zoom" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 4h6v6m0-6L10 14M19 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2h4"/></svg></span></a>
+                <div class="kit-shot-b">
+                    <div><span class="kit-shot-tag">JPG</span><b>Portrait</b><small>1329 × 1600 · high-res</small></div>
+                    <a class="kit-shot-dl" href="kit/ali-anwar-portrait.jpg" download aria-label="Download Portrait"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg></a>
+                </div>
+            </article>
+            <article class="kit-shot banner">
+                <a class="kit-shot-pv" href="kit/linkedin-banner-events.jpg" target="_blank" rel="noopener" aria-label="Open LinkedIn banner · events full size"><img src="kit/linkedin-banner-events.jpg" alt="LinkedIn banner with event photos" loading="lazy" width="3168" height="792"><span class="kit-shot-zoom" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 4h6v6m0-6L10 14M19 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2h4"/></svg></span></a>
+                <div class="kit-shot-b">
+                    <div><span class="kit-shot-tag">JPG</span><b>LinkedIn banner · events</b><small>3168 × 792</small></div>
+                    <a class="kit-shot-dl" href="kit/linkedin-banner-events.jpg" download aria-label="Download LinkedIn banner · events"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg></a>
+                </div>
+            </article>
+            <article class="kit-shot banner">
+                <a class="kit-shot-pv" href="kit/linkedin-banner-profile.jpg" target="_blank" rel="noopener" aria-label="Open LinkedIn banner · profile full size"><img src="kit/linkedin-banner-profile.jpg" alt="LinkedIn banner with profile summary" loading="lazy" width="3168" height="792"><span class="kit-shot-zoom" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 4h6v6m0-6L10 14M19 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2h4"/></svg></span></a>
+                <div class="kit-shot-b">
+                    <div><span class="kit-shot-tag">JPG</span><b>LinkedIn banner · profile</b><small>3168 × 792</small></div>
+                    <a class="kit-shot-dl" href="kit/linkedin-banner-profile.jpg" download aria-label="Download LinkedIn banner · profile"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg></a>
+                </div>
+            </article>
+        </section>
+
+    <section class="cf-wrap kit-sec" id="bios">
+        <div class="kit-h s-bios"><span class="kit-ic" aria-hidden="true">🪪</span><div><h2>Bios</h2><p>For "About you", "Summary" and headline boxes.</p></div></div>
+        <div class="kit-bios">
+            <article class="kit-bio"><header><b>Headline</b><span class="kit-count" data-count-for="bio-0"></span></header><p id="bio-0">Senior Platform &amp; Backend Engineer | Python (Django) · PHP (Laravel) · AWS · Docker | Security (CTFtime India #2) | LangChain</p><button class="kit-copy" type="button" data-copy-target="#bio-0">Copy</button></article>
+            <article class="kit-bio"><header><b>One-liner</b><span class="kit-count" data-count-for="bio-1"></span></header><p id="bio-1">Senior Platform &amp; Backend Engineer with 8+ years building and securing production systems in Python (Django), PHP (Laravel), Docker and AWS.</p><button class="kit-copy" type="button" data-copy-target="#bio-1">Copy</button></article>
+            <article class="kit-bio"><header><b>Short summary</b><span class="kit-count" data-count-for="bio-2"></span></header><p id="bio-2">I'm a Senior Platform &amp; Backend Engineer at DTDC with 8+ years across Logistics, FinTech and EdTech. I build and secure production systems with Python (Django), PHP (Laravel), Docker and AWS. I helped scale a payments product from $0 to $5M+, cut production bugs by 86%, and bring a strong security background (CTFtime India #2) plus hands-on LLM work with LangChain and MCP.</p><button class="kit-copy" type="button" data-copy-target="#bio-2">Copy</button></article>
+        </div>
+    </section>
+</main>
+<div class="kit-toast" role="status" aria-live="polite"></div>
+
+<footer class="cf-footer">© 2026 Ali Anwar. All rights reserved.</footer>
+<script src="assets/site.js?v=701a3ece" defer></script>
+<script src="assets/kit-templates.js?v=a69db21c" defer></script>
+<script src="assets/kit.js?v=a69db21c" defer></script>
+
+</body>
+</html>
