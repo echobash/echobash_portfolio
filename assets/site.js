@@ -430,3 +430,69 @@
         });
     }
 })();
+
+/* In-page video player: clicking a video card plays it here instead of sending people to YouTube.
+   Built from the .cf-vid cards on the page, so every page with cards gets the same player.
+   Ctrl/Cmd/middle-click and file:// pages keep the plain YouTube link. */
+(() => {
+  const cards = [...document.querySelectorAll('a.cf-vid[href*="youtube.com/watch"], a.cf-vid[href*="youtu.be/"]')];
+  if (!cards.length || location.protocol === 'file:' || typeof HTMLDialogElement !== 'function') return;
+  const idOf = (href) => { const u = new URL(href, location.href); return u.searchParams.get('v') || u.pathname.split('/').pop(); };
+  const text = (el, sel) => (el.querySelector(sel)?.textContent || '').trim();
+  const kind = (el) => ['sec', 'sys', 'net'].find((k) => el.classList.contains(k)) || 'net';
+  const vids = []; const seen = new Set();
+  cards.forEach((a) => {
+    const id = idOf(a.href); a.dataset.vpId = id;
+    if (seen.has(id)) return; seen.add(id);
+    vids.push({ id, href: a.href, kind: kind(a), tag: text(a, '.cf-vid-tag'), title: text(a, 'h3'), sub: text(a, 'p'), rel: text(a, '.cf-vid-rel') });
+  });
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const ext = '<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M8 7h9v9"/></svg>';
+  const dlg = document.createElement('dialog');
+  dlg.className = 'cf-vp'; dlg.setAttribute('aria-labelledby', 'cfVpTitle');
+  dlg.innerHTML = `<div class="cf-vp-box">
+    <button type="button" class="cf-vp-x" aria-label="Close">&times;</button>
+    <div class="cf-vp-head">
+      <div><span class="cf-eyebrow">// echobash on youtube</span><h2 id="cfVpTitle" tabindex="-1">I explain the systems I build</h2></div>
+      <a class="cf-vp-sub" href="https://www.youtube.com/@echobash?sub_confirmation=1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8Z"/><path fill="#ff0033" d="m9.8 15.1 5.8-3.1-5.8-3.1z"/></svg>Subscribe</a>
+    </div>
+    <div class="cf-vp-main">
+      <div class="cf-vp-screen"></div>
+      <div class="cf-vp-now" aria-live="polite"><span class="cf-vid-tag"></span><h3></h3><p></p><span class="rel"></span><a class="cf-vp-yt" target="_blank" rel="noopener noreferrer">Watch on YouTube ${ext}</a></div>
+    </div>
+    <div class="cf-vp-list-h"><span>// ${vids.length > 1 ? 'more episodes' : 'episode'}</span><a href="https://www.youtube.com/@echobash/videos" target="_blank" rel="noopener noreferrer">All videos &rarr;</a></div>
+    <div class="cf-vp-list" role="list"></div>
+  </div>`;
+  document.body.appendChild(dlg);
+  const $ = (s) => dlg.querySelector(s);
+  const list = $('.cf-vp-list');
+  vids.forEach((v, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'cf-vp-item ' + v.kind; b.setAttribute('role', 'listitem');
+    b.innerHTML = `<img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"><b>${esc(v.title)}</b>`;
+    b.addEventListener('click', () => play(i));
+    list.appendChild(b);
+  });
+  if (vids.length < 2) { list.hidden = true; }
+  function play(i) {
+    const v = vids[i];
+    $('.cf-vp-screen').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&modestbranding=1" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    const now = $('.cf-vp-now'); now.className = 'cf-vp-now ' + v.kind;
+    $('.cf-vp-now .cf-vid-tag').textContent = v.tag; $('.cf-vp-now h3').textContent = v.title;
+    $('.cf-vp-now p').textContent = v.sub; $('.cf-vp-now .rel').textContent = v.rel; $('.cf-vp-now .rel').hidden = !v.rel;
+    $('.cf-vp-yt').href = v.href;
+    list.querySelectorAll('.cf-vp-item').forEach((b, k) => b.setAttribute('aria-current', k === i ? 'true' : 'false'));
+    list.children[i]?.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+  }
+  const close = () => dlg.close();
+  $('.cf-vp-x').addEventListener('click', close);
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+  dlg.addEventListener('close', () => { $('.cf-vp-screen').innerHTML = ''; });   // stops the video
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a.cf-vid[data-vp-id]');
+    if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    play(Math.max(0, vids.findIndex((v) => v.id === a.dataset.vpId)));
+    dlg.showModal(); $('#cfVpTitle').focus({ preventScroll: true });
+  });
+})();
